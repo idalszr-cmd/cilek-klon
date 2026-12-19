@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Minik Dünya",
+    "slug": "minik-dunya"
+  },
+  {
+    "id": 2,
+    "name": "Yıldız Mobilya",
+    "slug": "yildiz-mobilya"
+  },
+  {
+    "id": 3,
+    "name": "Bulut Kids",
+    "slug": "bulut-kids"
+  },
+  {
+    "id": 4,
+    "name": "Orman Ev",
+    "slug": "orman-ev"
+  },
+  {
+    "id": 5,
+    "name": "Papatya Home",
+    "slug": "papatya-home"
+  },
+  {
+    "id": 6,
+    "name": "Gökkuşağı",
+    "slug": "gokkusagi"
+  },
+  {
+    "id": 7,
+    "name": "Nar Design",
+    "slug": "nar-design"
+  },
+  {
+    "id": 8,
+    "name": "Şeker Oda",
+    "slug": "seker-oda"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Bebek Odası",
+    "slug": "bebek-odasi"
+  },
+  {
+    "id": 2,
+    "name": "Çocuk Odası",
+    "slug": "cocuk-odasi"
+  },
+  {
+    "id": 3,
+    "name": "Genç Odası",
+    "slug": "genc-odasi"
+  },
+  {
+    "id": 4,
+    "name": "Yatak",
+    "slug": "yatak"
+  },
+  {
+    "id": 5,
+    "name": "Dekorasyon",
+    "slug": "dekorasyon"
+  },
+  {
+    "id": 6,
+    "name": "Aydınlatma",
+    "slug": "aydinlatma"
+  },
+  {
+    "id": 7,
+    "name": "Halı",
+    "slug": "hali"
+  },
+  {
+    "id": 8,
+    "name": "Tekstil",
+    "slug": "tekstil"
+  },
+  {
+    "id": 9,
+    "name": "Oyuncak",
+    "slug": "oyuncak"
+  },
+  {
+    "id": 10,
+    "name": "Depolama",
+    "slug": "depolama"
+  }
+]

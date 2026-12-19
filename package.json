@@ -9,7 +9,8 @@
     "build": "nuxt build",
     "generate": "nuxt generate",
     "postinstall": "nuxt prepare",
-    "api": "tsx server-api/index.ts"
+    "api": "tsx server-api/index.ts",
+    "seed": "node scripts/generate-data.mjs"
   },
   "keywords": [],
   "author": "",
