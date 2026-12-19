@@ -1,27 +1,19 @@
 <template>
   <div style="padding: 24px; display: grid; gap: 16px; max-width: 360px">
-    <div style="display: flex; gap: 12px">
-      <BaseIcon name="search" />
-      <BaseIcon name="heart" />
-      <BaseIcon name="user" />
-      <BaseIcon name="cart" />
-      <BaseIcon name="menu" />
-      <BaseIcon name="chevron-down" />
-      <BaseIcon name="close" />
+    <BaseTextarea v-model="note" placeholder="Siparişiniz için not yazın" />
+    <div style="display: flex; gap: 16px">
+      <BaseRadio v-model="cargo" name="cargo" value="standard">Standart</BaseRadio>
+      <BaseRadio v-model="cargo" name="cargo" value="fast">Hızlı ({{ cargo }})</BaseRadio>
     </div>
-    <BaseCheckbox v-model="checked">Şartları kabul ediyorum ({{ checked }})</BaseCheckbox>
-    <div><BaseTag removable @remove="removed = true">{{ removed ? 'Kaldırıldı' : 'Ceviz' }}</BaseTag></div>
-    <BaseSpinner />
-    <BaseSelect v-model="sort" placeholder="Sırala" :options="sortOptions" />
+    <BaseSkeleton height="20px" />
+    <BaseSkeleton width="60%" />
+    <BaseDivider />
+    <BaseImage src="https://placehold.co/600x600?text=Urun" alt="Örnek ürün" />
+    <BaseImage src="https://bozuk.adres/yok.png" alt="Bozuk görsel" />
   </div>
 </template>
 
 <script setup lang="ts">
-const checked = ref(false)
-const removed = ref(false)
-const sort = ref('')
-const sortOptions = [
-  { value: 'price-asc', label: 'Fiyat: Artan' },
-  { value: 'price-desc', label: 'Fiyat: Azalan' },
-]
+const note = ref('')
+const cargo = ref('standard')
 </script>

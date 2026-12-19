@@ -36,3 +36,8 @@ Araç: Claude (sohbet)
 - **İstem:** Icon, Checkbox, Tag, Spinner ve Select atomlarını store içermeden, prop/emit ile yaz.
 - **Değerlendirme:** İkonlar paket kurmadan tek dosyada SVG olarak tanımlandı. `v-html` sadece koda sabit yazılmış SVG metinlerinde kullanıldı, güvenlik açısından kabul edilebilir.
 - **Elle yapılan:** Hepsini geçici test sayfasında tarayıcıda denedim.
+
+## Kayıt 8 - Üçüncü atom grubu
+- **İstem:** Textarea, Radio, Skeleton, Divider ve Image atomlarını yaz, atom sayısı 15'e tamamlansın.
+- **Değerlendirme:** Image atomu yüklenemeyen görselde yer tutucuya düşüyor, Skeleton yükleme durumları için lazım olacak. Hepsi prop tabanlı.
+- **Elle yapılan:** Bozuk görsel adresiyle yedek görselin devreye girdiğini tarayıcıda doğruladım.
