@@ -66,3 +66,8 @@ Araç: Claude (sohbet)
 - **İstem:** Katalog verisini Express'ten, sepet ve favorileri Firestore'dan yöneten Pinia store'ları yaz.
 - **Değerlendirme:** Pinia yerel durumu tutuyor, Firestore kalıcı kopya. Girişte misafir sepeti ile hesap sepeti birleşiyor. Hocanın "Pinia yerel" açıklamasıyla uyumlu.
 - **Elle yapılan:** Misafir sepeti, girişte birleşme, yenileme ve çıkışta sıfırlanmayı tarayıcıda, belgeleri Firestore konsolunda doğruladım.
+
+## Kayıt 14 - UI store, composable'lar ve middleware
+- **İstem:** ui store'u, 6 composable ve 3 route middleware yaz. Middleware'ler Firebase oturumu hazır olana kadar beklesin.
+- **Değerlendirme:** Middleware'ler sunucuda çalışmıyor çünkü Firebase eklentisi sadece istemcide. Bu yüzden CSR sayfalarında kullanılacak. Form doğrulama `any` kullanmadan generic tiplerle yazıldı.
+- **Elle yapılan:** Debounce gecikmesini, form hatalarını ve bildirimlerin silinmesini tarayıcıda denedim.

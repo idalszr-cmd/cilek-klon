@@ -1,53 +1,43 @@
 <template>
-  <div style="padding: 24px; display: grid; gap: 12px; max-width: 460px">
-    <template v-if="auth.isLoggedIn">
-      <p>Giriş: {{ auth.user?.email }}</p>
-      <BaseButton variant="outline" @click="auth.logout()">Çıkış Yap</BaseButton>
-    </template>
-    <template v-else>
-      <p>Misafir (sepet sadece bu sayfada kalır)</p>
-      <BaseInput v-model="email" type="email" placeholder="E-posta" />
-      <BaseInput v-model="password" type="password" placeholder="Şifre" />
-      <BaseButton :loading="auth.loading" @click="auth.login(email, password)">Giriş Yap</BaseButton>
-      <p v-if="auth.error" style="color: var(--color-danger)">{{ auth.error }}</p>
-    </template>
+  <div style="padding: 24px; display: grid; gap: 14px; max-width: 420px">
+    <div style="display: flex; gap: 8px">
+      <BaseButton size="sm" @click="toast.success('Kaydedildi')">Başarılı</BaseButton>
+      <BaseButton size="sm" variant="outline" @click="toast.error('Bir hata oldu')">Hata</BaseButton>
+      <BaseButton size="sm" variant="text" @click="toast.info('Bilgi')">Bilgi</BaseButton>
+    </div>
+    <p v-for="t in ui.toasts" :key="t.id">[{{ t.type }}] {{ t.message }}</p>
 
     <BaseDivider />
-    <p><b>Sepet:</b> {{ cart.count }} adet, toplam {{ cart.total }} TL | <b>Favori:</b> {{ favorites.count }}</p>
-    <BaseSpinner v-if="loading" />
-    <p v-if="loadError" style="color: var(--color-danger)">{{ loadError }}</p>
-    <div v-for="p in products" :key="p.id" style="display: flex; gap: 8px; align-items: center">
-      <span style="flex: 1">{{ p.name }} - {{ p.price }} TL</span>
-      <BaseButton size="sm" @click="cart.add(p)">Sepete</BaseButton>
-      <BaseButton size="sm" variant="outline" @click="favorites.toggle(p.id)">
-        {{ favorites.has(p.id) ? '♥' : '♡' }}
-      </BaseButton>
-    </div>
+    <BaseInput v-model="search" placeholder="Yaz, 300 ms sonra görünsün" />
+    <p>Anlık: {{ search }} | Gecikmeli: {{ delayed }}</p>
+
+    <BaseDivider />
+    <FormField label="E-posta" :error="errors.email">
+      <BaseInput v-model="values.email" :error="!!errors.email" @blur="validateField('email')" />
+    </FormField>
+    <FormField label="Şifre" :error="errors.password">
+      <BaseInput v-model="values.password" type="password" :error="!!errors.password" @blur="validateField('password')" />
+    </FormField>
+    <BaseButton @click="submit">Doğrula</BaseButton>
   </div>
 </template>
 
 <script setup lang="ts">
-import type { Product } from '~/types'
+const toast = useToast()
+const ui = useUiStore()
 
-const auth = useAuthStore()
-const cart = useCartStore()
-const favorites = useFavoritesStore()
-const catalog = useCatalogStore()
+const search = ref('')
+const delayed = useDebounce(search, 300)
 
-const email = ref('')
-const password = ref('')
-const products = ref<Product[]>([])
-const loading = ref(true)
-const loadError = ref('')
+const { values, errors, validateField, validate } = useFormValidation(
+  { email: '', password: '' },
+  {
+    email: [validators.required(), validators.email()],
+    password: [validators.required(), validators.minLength(6)],
+  },
+)
 
-onMounted(async () => {
-  try {
-    const res = await catalog.fetchProducts({ limit: 5, sort: 'rating' })
-    products.value = res.data
-  } catch {
-    loadError.value = 'Ürünler yüklenemedi. API çalışıyor mu?'
-  } finally {
-    loading.value = false
-  }
-})
+const submit = () => {
+  if (validate()) toast.success('Form geçerli')
+}
 </script>
