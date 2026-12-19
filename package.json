@@ -1,0 +1,29 @@
+{
+  "name": "cilek-klon",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "postinstall": "nuxt prepare"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@pinia/nuxt": "^1.0.4",
+    "firebase": "^13.5.1",
+    "nuxt": "^3.21.11",
+    "pinia": "^4.1.1",
+    "vue": "^3.5.48",
+    "vue-router": "^4.6.5"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "vue-tsc": "^3.4.3"
+  }
+}
