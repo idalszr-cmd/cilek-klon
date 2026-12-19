@@ -41,3 +41,8 @@ Araç: Claude (sohbet)
 - **İstem:** Textarea, Radio, Skeleton, Divider ve Image atomlarını yaz, atom sayısı 15'e tamamlansın.
 - **Değerlendirme:** Image atomu yüklenemeyen görselde yer tutucuya düşüyor, Skeleton yükleme durumları için lazım olacak. Hepsi prop tabanlı.
 - **Elle yapılan:** Bozuk görsel adresiyle yedek görselin devreye girdiğini tarayıcıda doğruladım.
+
+## Kayıt 9 - İlk molecule grubu
+- **İstem:** FormField, SearchBar, QuantitySelector ve ProductPrice molecule'lerini sadece prop/emit ile çalışacak şekilde yaz.
+- **Değerlendirme:** Hiçbiri store'a erişmiyor, atomları içe alıyor, bağımlılık yönü doğru. `defineModel` ile v-model desteği var.
+- **Elle yapılan:** Arama gönderme, hata mesajı ve sayaç sınırlarını tarayıcıda denedim.
