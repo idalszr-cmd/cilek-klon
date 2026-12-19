@@ -11,3 +11,13 @@ Araç: Claude (sohbet)
 - **İstem:** Proje gereksinim belgesine göre ajan kural dosyası hazırla.
 - **Değerlendirme:** Teknoloji yığını, Atomic Design kuralları ve yasaklar belgeyle uyumlu yazıldı.
 - **Elle yapılan:** Dosyayı okuyup içeriği kontrol ettim, commit'ledim.
+
+## Kayıt 3 - Örnek veri üretici
+- **İstem:** 100 ürün, 10 kategori, 8 marka için telifsiz örnek veri scripti yaz.
+- **Değerlendirme:** Script uydurma isimler ve yer tutucu görsel kullandı, belgedeki telif kuralına uygun.
+- **Elle yapılan:** Scripti çalıştırıp çıkan JSON dosyalarını kontrol ettim.
+
+## Kayıt 4 - Express API
+- **İstem:** Filtre, sıralama ve sayfalama destekleyen 12 uçlu Express API yaz.
+- **Değerlendirme:** İlk denemede sunucu dosyası oluşmadı, sonra iki kutu birleşince dosyaya fazladan bir satır girdi ve çalışmadı. Uçlar asgari şartı karşılıyor, hata kodları tutarlı.
+- **Elle yapılan:** Hataları terminal çıktısından teşhis edip çöp satırı sildim, uçları tarayıcıda tek tek denedim.
