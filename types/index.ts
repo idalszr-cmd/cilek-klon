@@ -80,3 +80,15 @@ export interface AppUser {
   email: string
   displayName: string
 }
+
+export interface ProductQuery {
+  category?: string
+  brand?: string
+  campaign?: string
+  minPrice?: number
+  maxPrice?: number
+  q?: string
+  sort?: ProductSort
+  page?: number
+  limit?: number
+}

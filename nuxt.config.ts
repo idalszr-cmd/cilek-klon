@@ -7,6 +7,7 @@ export default defineNuxtConfig({
   components: [{ path: '~/components', pathPrefix: false }],
   runtimeConfig: {
     public: {
+      apiBase: 'http://localhost:3001/api',
       firebaseApiKey: '',
       firebaseAuthDomain: '',
       firebaseProjectId: '',

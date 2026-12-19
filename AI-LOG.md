@@ -61,3 +61,8 @@ Araç: Claude (sohbet)
 - **İstem:** Firebase Auth ile giriş, kayıt, çıkış ve şifre sıfırlama yapan bir Pinia store yaz, hata mesajları Türkçe olsun.
 - **Değerlendirme:** `onAuthStateChanged` ile oturum yenilemede korunuyor. Hata kodları Türkçe mesaja çevriliyor. Eklenti adını alfabetik yükleme sırasına göre seçtirdim.
 - **Elle yapılan:** Kayıt, yenileme, çıkış ve yanlış şifre senaryolarını tarayıcıda, kullanıcıyı da Firebase konsolunda doğruladım.
+
+## Kayıt 13 - Catalog, cart ve favorites store'ları
+- **İstem:** Katalog verisini Express'ten, sepet ve favorileri Firestore'dan yöneten Pinia store'ları yaz.
+- **Değerlendirme:** Pinia yerel durumu tutuyor, Firestore kalıcı kopya. Girişte misafir sepeti ile hesap sepeti birleşiyor. Hocanın "Pinia yerel" açıklamasıyla uyumlu.
+- **Elle yapılan:** Misafir sepeti, girişte birleşme, yenileme ve çıkışta sıfırlanmayı tarayıcıda, belgeleri Firestore konsolunda doğruladım.
