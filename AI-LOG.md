@@ -26,3 +26,8 @@ Araç: Claude (sohbet)
 - **İstem:** Atomic Design kurallarına uygun, store içermeyen bir düğme atomu yaz.
 - **Değerlendirme:** Prop tabanlı (variant, size, loading), TypeScript tipli ve `<slot>` kullanıyor, atom kuralına uygun.
 - **Elle yapılan:** Dört varyantı tarayıcıda denedim.
+
+## Kayıt 6 - Temel atom bileşenleri
+- **İstem:** Input, Badge, Price, Rating atomlarını store içermeyen, prop tabanlı ve TypeScript tipli yaz.
+- **Değerlendirme:** `defineModel` ve `Intl.NumberFormat` kullandı, atom kurallarına uygun. Renkler CSS değişkenlerinden geliyor.
+- **Elle yapılan:** Hepsini geçici test sayfasında tarayıcıda denedim.
