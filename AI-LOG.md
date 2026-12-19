@@ -21,3 +21,8 @@ Araç: Claude (sohbet)
 - **İstem:** Filtre, sıralama ve sayfalama destekleyen 12 uçlu Express API yaz.
 - **Değerlendirme:** İlk denemede sunucu dosyası oluşmadı, sonra iki kutu birleşince dosyaya fazladan bir satır girdi ve çalışmadı. Uçlar asgari şartı karşılıyor, hata kodları tutarlı.
 - **Elle yapılan:** Hataları terminal çıktısından teşhis edip çöp satırı sildim, uçları tarayıcıda tek tek denedim.
+
+## Kayıt 5 - İlk atom bileşeni (BaseButton)
+- **İstem:** Atomic Design kurallarına uygun, store içermeyen bir düğme atomu yaz.
+- **Değerlendirme:** Prop tabanlı (variant, size, loading), TypeScript tipli ve `<slot>` kullanıyor, atom kuralına uygun.
+- **Elle yapılan:** Dört varyantı tarayıcıda denedim.
