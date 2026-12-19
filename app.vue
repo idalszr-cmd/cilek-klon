@@ -1,19 +1,30 @@
 <template>
-  <div style="padding: 24px; display: grid; gap: 16px; max-width: 360px">
-    <BaseTextarea v-model="note" placeholder="Siparişiniz için not yazın" />
-    <div style="display: flex; gap: 16px">
-      <BaseRadio v-model="cargo" name="cargo" value="standard">Standart</BaseRadio>
-      <BaseRadio v-model="cargo" name="cargo" value="fast">Hızlı ({{ cargo }})</BaseRadio>
-    </div>
-    <BaseSkeleton height="20px" />
-    <BaseSkeleton width="60%" />
-    <BaseDivider />
-    <BaseImage src="https://placehold.co/600x600?text=Urun" alt="Örnek ürün" />
-    <BaseImage src="https://bozuk.adres/yok.png" alt="Bozuk görsel" />
+  <div style="padding: 24px; display: grid; gap: 20px; max-width: 480px">
+    <Breadcrumb :items="[{ label: 'Ana Sayfa', to: '/' }, { label: 'Çocuk Odası', to: '/' }, { label: 'Karyola' }]" />
+    <SortSelect v-model="sort" />
+    <p>Seçili sıralama: {{ sort || '-' }}</p>
+    <CartItem
+      :item="line"
+      @update-quantity="line.quantity = $event"
+      @remove="removed = true"
+    />
+    <p v-if="removed">Ürün sepetten çıkarıldı.</p>
+    <Pagination :page="page" :total-pages="9" @change="page = $event" />
+    <p>Aktif sayfa: {{ page }}</p>
   </div>
 </template>
 
 <script setup lang="ts">
-const note = ref('')
-const cargo = ref('standard')
+import type { CartLine } from '~/types'
+
+const sort = ref('')
+const page = ref(1)
+const removed = ref(false)
+const line = ref<CartLine>({
+  productId: 1,
+  name: 'Beşik Beyaz',
+  image: 'https://placehold.co/600x600?text=Besik',
+  price: 4500,
+  quantity: 2,
+})
 </script>

@@ -46,3 +46,8 @@ Araç: Claude (sohbet)
 - **İstem:** FormField, SearchBar, QuantitySelector ve ProductPrice molecule'lerini sadece prop/emit ile çalışacak şekilde yaz.
 - **Değerlendirme:** Hiçbiri store'a erişmiyor, atomları içe alıyor, bağımlılık yönü doğru. `defineModel` ile v-model desteği var.
 - **Elle yapılan:** Arama gönderme, hata mesajı ve sayaç sınırlarını tarayıcıda denedim.
+
+## Kayıt 10 - İkinci molecule grubu
+- **İstem:** Breadcrumb, Pagination, CartItem ve SortSelect molecule'lerini yaz, sepet satırı için tip ekle.
+- **Değerlendirme:** CartItem miktar değişimini ve silmeyi emit ile yukarı bildiriyor, store'a dokunmuyor. Sıralama seçenekleri API'dekiyle aynı.
+- **Elle yapılan:** Sayfalama, miktar sınırları ve silme akışını tarayıcıda denedim.

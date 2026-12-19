@@ -66,3 +66,11 @@ export interface ApiError {
     message: string
   }
 }
+
+export interface CartLine {
+  productId: number
+  name: string
+  image: string
+  price: number
+  quantity: number
+}
