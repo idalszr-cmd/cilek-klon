@@ -56,3 +56,8 @@ Araç: Claude (sohbet)
 - **İstem:** Firebase'i runtimeConfig ve .env üzerinden, sadece istemci tarafında çalışan bir Nuxt eklentisiyle bağla.
 - **Değerlendirme:** Yapılandırma değerleri kodda değil `.env` içinde, `.env.example` şablonu repoda. Eklenti `.client.ts` uzantılı, sunucuda çalışmıyor.
 - **Elle yapılan:** Firebase projesini, Auth ve Firestore'u konsoldan kendim açtım, değerleri `.env` dosyasına kendim yazdım. Bağlantıyı tarayıcıda doğruladım.
+
+## Kayıt 12 - Auth store
+- **İstem:** Firebase Auth ile giriş, kayıt, çıkış ve şifre sıfırlama yapan bir Pinia store yaz, hata mesajları Türkçe olsun.
+- **Değerlendirme:** `onAuthStateChanged` ile oturum yenilemede korunuyor. Hata kodları Türkçe mesaja çevriliyor. Eklenti adını alfabetik yükleme sırasına göre seçtirdim.
+- **Elle yapılan:** Kayıt, yenileme, çıkış ve yanlış şifre senaryolarını tarayıcıda, kullanıcıyı da Firebase konsolunda doğruladım.
