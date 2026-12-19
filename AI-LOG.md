@@ -31,3 +31,8 @@ Araç: Claude (sohbet)
 - **İstem:** Input, Badge, Price, Rating atomlarını store içermeyen, prop tabanlı ve TypeScript tipli yaz.
 - **Değerlendirme:** `defineModel` ve `Intl.NumberFormat` kullandı, atom kurallarına uygun. Renkler CSS değişkenlerinden geliyor.
 - **Elle yapılan:** Hepsini geçici test sayfasında tarayıcıda denedim.
+
+## Kayıt 7 - İkinci atom grubu
+- **İstem:** Icon, Checkbox, Tag, Spinner ve Select atomlarını store içermeden, prop/emit ile yaz.
+- **Değerlendirme:** İkonlar paket kurmadan tek dosyada SVG olarak tanımlandı. `v-html` sadece koda sabit yazılmış SVG metinlerinde kullanıldı, güvenlik açısından kabul edilebilir.
+- **Elle yapılan:** Hepsini geçici test sayfasında tarayıcıda denedim.
