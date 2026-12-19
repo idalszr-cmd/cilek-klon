@@ -51,3 +51,8 @@ Araç: Claude (sohbet)
 - **İstem:** Breadcrumb, Pagination, CartItem ve SortSelect molecule'lerini yaz, sepet satırı için tip ekle.
 - **Değerlendirme:** CartItem miktar değişimini ve silmeyi emit ile yukarı bildiriyor, store'a dokunmuyor. Sıralama seçenekleri API'dekiyle aynı.
 - **Elle yapılan:** Sayfalama, miktar sınırları ve silme akışını tarayıcıda denedim.
+
+## Kayıt 11 - Firebase bağlantısı
+- **İstem:** Firebase'i runtimeConfig ve .env üzerinden, sadece istemci tarafında çalışan bir Nuxt eklentisiyle bağla.
+- **Değerlendirme:** Yapılandırma değerleri kodda değil `.env` içinde, `.env.example` şablonu repoda. Eklenti `.client.ts` uzantılı, sunucuda çalışmıyor.
+- **Elle yapılan:** Firebase projesini, Auth ve Firestore'u konsoldan kendim açtım, değerleri `.env` dosyasına kendim yazdım. Bağlantıyı tarayıcıda doğruladım.
