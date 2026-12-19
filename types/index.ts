@@ -92,3 +92,14 @@ export interface ProductQuery {
   page?: number
   limit?: number
 }
+
+export type ToastType = 'success' | 'error' | 'info'
+
+export interface ToastMessage {
+  id: number
+  type: ToastType
+  message: string
+}
+
+export type ModalName = 'login' | 'address' | 'quick-view'
+export type DrawerName = 'mini-cart' | 'mobile-menu' | 'filters'
