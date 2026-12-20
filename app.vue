@@ -1,43 +1,30 @@
 <template>
-  <div style="padding: 24px; display: grid; gap: 14px; max-width: 420px">
-    <div style="display: flex; gap: 8px">
-      <BaseButton size="sm" @click="toast.success('Kaydedildi')">Başarılı</BaseButton>
-      <BaseButton size="sm" variant="outline" @click="toast.error('Bir hata oldu')">Hata</BaseButton>
-      <BaseButton size="sm" variant="text" @click="toast.info('Bilgi')">Bilgi</BaseButton>
+  <div style="padding: 24px; display: grid; gap: 20px; max-width: 480px">
+    <ToastItem type="success" message="Ürün sepete eklendi." />
+    <ToastItem type="error" message="Bir hata oluştu." @close="closed = true" />
+    <p v-if="closed">Bildirim kapatma olayı geldi.</p>
+
+    <FilterGroup v-model="selectedColors" title="Renk" :options="colorOptions" />
+    <p>Seçili renkler: {{ selectedColors.join(', ') || '-' }}</p>
+
+    <div style="width: 200px">
+      <CategoryTile name="Çocuk Odası" to="/" image="https://placehold.co/600x450?text=Cocuk+Odasi" />
     </div>
-    <p v-for="t in ui.toasts" :key="t.id">[{{ t.type }}] {{ t.message }}</p>
 
-    <BaseDivider />
-    <BaseInput v-model="search" placeholder="Yaz, 300 ms sonra görünsün" />
-    <p>Anlık: {{ search }} | Gecikmeli: {{ delayed }}</p>
-
-    <BaseDivider />
-    <FormField label="E-posta" :error="errors.email">
-      <BaseInput v-model="values.email" :error="!!errors.email" @blur="validateField('email')" />
-    </FormField>
-    <FormField label="Şifre" :error="errors.password">
-      <BaseInput v-model="values.password" type="password" :error="!!errors.password" @blur="validateField('password')" />
-    </FormField>
-    <BaseButton @click="submit">Doğrula</BaseButton>
+    <StepIndicator :steps="['Adres', 'Kargo', 'Ödeme']" :current="step" />
+    <div style="display: flex; gap: 8px">
+      <BaseButton size="sm" variant="outline" :disabled="step <= 0" @click="step--">Geri</BaseButton>
+      <BaseButton size="sm" :disabled="step >= 2" @click="step++">İleri</BaseButton>
+    </div>
   </div>
 </template>
 
 <script setup lang="ts">
-const toast = useToast()
-const ui = useUiStore()
-
-const search = ref('')
-const delayed = useDebounce(search, 300)
-
-const { values, errors, validateField, validate } = useFormValidation(
-  { email: '', password: '' },
-  {
-    email: [validators.required(), validators.email()],
-    password: [validators.required(), validators.minLength(6)],
-  },
-)
-
-const submit = () => {
-  if (validate()) toast.success('Form geçerli')
-}
+const closed = ref(false)
+const selectedColors = ref<string[]>([])
+const colorOptions = [
+  { value: 'beyaz', label: 'Beyaz' },
+  { value: 'ceviz', label: 'Ceviz' },
+]
+const step = ref(0)
 </script>

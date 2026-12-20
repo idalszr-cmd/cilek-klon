@@ -71,3 +71,8 @@ Araç: Claude (sohbet)
 - **İstem:** ui store'u, 6 composable ve 3 route middleware yaz. Middleware'ler Firebase oturumu hazır olana kadar beklesin.
 - **Değerlendirme:** Middleware'ler sunucuda çalışmıyor çünkü Firebase eklentisi sadece istemcide. Bu yüzden CSR sayfalarında kullanılacak. Form doğrulama `any` kullanmadan generic tiplerle yazıldı.
 - **Elle yapılan:** Debounce gecikmesini, form hatalarını ve bildirimlerin silinmesini tarayıcıda denedim.
+
+## Kayıt 15 - Üçüncü molecule grubu
+- **İstem:** ToastItem, FilterGroup, CategoryTile ve StepIndicator molecule'lerini store'a erişmeden yaz.
+- **Değerlendirme:** Hiçbiri store kullanmıyor. FilterGroup seçili değerleri `defineModel` ile dizi olarak yukarı bildiriyor. Bildirim durumunu store tutacak, ToastItem sadece görünüm.
+- **Elle yapılan:** Seçim, kapatma ve adım ilerletme davranışlarını tarayıcıda denedim.
