@@ -76,3 +76,8 @@ Araç: Claude (sohbet)
 - **İstem:** ToastItem, FilterGroup, CategoryTile ve StepIndicator molecule'lerini store'a erişmeden yaz.
 - **Değerlendirme:** Hiçbiri store kullanmıyor. FilterGroup seçili değerleri `defineModel` ile dizi olarak yukarı bildiriyor. Bildirim durumunu store tutacak, ToastItem sadece görünüm.
 - **Elle yapılan:** Seçim, kapatma ve adım ilerletme davranışlarını tarayıcıda denedim.
+
+## Kayıt 16 - İlk organism'ler ve default layout
+- **İstem:** AppHeader, AppFooter, ToastContainer ve ProductCard organism'lerini ve default layout'u yaz.
+- **Değerlendirme:** Organism'ler store ve composable kullanabiliyor, molecule ve atomları birleştiriyor. Header kategorileri `useAsyncData` ile SSR'da çekiyor. Layout veri içermiyor, sadece yerleşim ve slot.
+- **Elle yapılan:** Sepete ekleme, favori ve bildirimleri tarayıcıda, dar ekranda responsive davranışı pencereyi küçülterek denedim, konsolu hidrasyon hatası için kontrol ettim.
