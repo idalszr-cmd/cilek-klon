@@ -81,3 +81,8 @@ Araç: Claude (sohbet)
 - **İstem:** AppHeader, AppFooter, ToastContainer ve ProductCard organism'lerini ve default layout'u yaz.
 - **Değerlendirme:** Organism'ler store ve composable kullanabiliyor, molecule ve atomları birleştiriyor. Header kategorileri `useAsyncData` ile SSR'da çekiyor. Layout veri içermiyor, sadece yerleşim ve slot.
 - **Elle yapılan:** Sepete ekleme, favori ve bildirimleri tarayıcıda, dar ekranda responsive davranışı pencereyi küçülterek denedim, konsolu hidrasyon hatası için kontrol ettim.
+
+## Kayıt 17 - Kategori listeleme sayfası
+- **İstem:** Filtre, sıralama ve sayfalama durumunu URL'de tutan kategori sayfasını ve FilterSidebar organism'ini yaz.
+- **Değerlendirme:** Durum URL'den okunuyor, sayfa yenilenince kaybolmuyor. Yükleme (skeleton), hata (tekrar dene) ve boş durum ekranları var. Filtre paneli marka listesini store'dan aldığı için organism.
+- **Elle yapılan:** Filtre, sıralama, sayfalama, boş sonuç ve API kapalıyken hata durumunu tarayıcıda denedim.
