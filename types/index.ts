@@ -103,3 +103,9 @@ export interface ToastMessage {
 
 export type ModalName = 'login' | 'address' | 'quick-view'
 export type DrawerName = 'mini-cart' | 'mobile-menu' | 'filters'
+
+export interface ProductFilters {
+  brand: string
+  minPrice: string
+  maxPrice: string
+}
