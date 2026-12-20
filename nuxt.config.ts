@@ -5,6 +5,11 @@ export default defineNuxtConfig({
   typescript: { strict: true },
   css: ['~/assets/css/main.css'],
   components: [{ path: '~/components', pathPrefix: false }],
+  app: {
+    head: {
+      htmlAttrs: { lang: 'tr' },
+    },
+  },
   runtimeConfig: {
     public: {
       apiBase: 'http://localhost:3001/api',
