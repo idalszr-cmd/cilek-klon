@@ -1,2 +1,2 @@
-[main 8d8bd2c] style: siyah çerçeveli düğmeler, kutulu miktar seçici, kare form alanları ve lang=trcat
- 3 files changed, 49 insertions(+), 8 deletions(-)
+[main c7f2eb0] style: siyah çerçeveli düğmeler, kutulu miktar seçici, kare form alanları ve lang=trcat
+ 1 file changed, 2 insertions(+), 30 deletions(-)
