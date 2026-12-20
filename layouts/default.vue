@@ -5,6 +5,7 @@
       <slot />
     </main>
     <AppFooter />
+    <MiniCart />
     <ToastContainer />
   </div>
 </template>

@@ -35,7 +35,7 @@ const onSearch = (q: string) => {
           <BaseIcon name="heart" />
           <span v-if="favorites.count > 0" class="header__count">{{ favorites.count }}</span>
         </NuxtLink>
-        <NuxtLink to="/sepet" class="header__action">
+        <NuxtLink to="/sepet" class="header__action" @click.prevent="ui.openDrawer('mini-cart')">
           <BaseIcon name="cart" />
           <span v-if="cart.count > 0" class="header__count">{{ cart.count }}</span>
         </NuxtLink>
