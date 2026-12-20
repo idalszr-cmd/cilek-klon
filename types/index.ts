@@ -71,6 +71,7 @@ export interface ApiError {
 
 export interface CartLine {
   productId: number
+  code?: string
   name: string
   image: string
   price: number

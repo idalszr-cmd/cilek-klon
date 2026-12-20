@@ -50,6 +50,8 @@ export const useCartStore = defineStore('cart', () => {
     } else {
       items.value.push({
         productId: product.id,
+        code: product.code,
+        code: product.code,
         name: product.name,
         image: product.image,
         price: product.price,
