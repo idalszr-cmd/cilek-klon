@@ -1,78 +1,58 @@
 <script setup lang="ts">
-const auth = useAuthStore()
 const cart = useCartStore()
-const favorites = useFavoritesStore()
 const ui = useUiStore()
-const catalog = useCatalogStore()
 
 const query = ref('')
-const { data: categories } = await useAsyncData('header-categories', () => catalog.fetchCategories())
+const searchOpen = ref(false)
 
 const onSearch = (q: string) => {
+  searchOpen.value = false
   navigateTo({ path: '/arama', query: { q } })
 }
 </script>
 
 <template>
   <header class="header">
-    <div class="header__top">
-      <button type="button" class="header__menu" aria-label="Menüyü aç" @click="ui.openDrawer('mobile-menu')">
-        <BaseIcon name="menu" :size="24" />
-      </button>
+    <div class="header__bar">
+      <NuxtLink to="/" class="header__logo" aria-label="Ana sayfa">
+        <svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 22C6.5 18.5 4 13 5 8c2.5-1.2 4.5-1.2 7 0 2.5-1.2 4.5-1.2 7 0 1 5-1.5 10.5-7 14z" fill="#fff" />
+          <path d="M12 7C10.5 3.5 7.5 3 6 4c2 .3 3 1.3 3.2 3M12 7c1.5-3.5 4.5-4 6-3-2 .3-3 1.3-3.2 3" fill="#3e9b4f" />
+        </svg>
+        <span>Çilek Klon</span>
+      </NuxtLink>
 
-      <NuxtLink to="/" class="header__brand">Çilek Klon</NuxtLink>
-
-      <div class="header__search">
-        <SearchBar v-model="query" @submit="onSearch" />
-      </div>
-
-      <nav class="header__actions" aria-label="Hesap ve sepet">
-        <NuxtLink :to="auth.isLoggedIn ? '/hesap' : '/giris'" class="header__action">
-          <BaseIcon name="user" />
-          <span class="header__action-label">{{ auth.ready && auth.user ? auth.user.displayName || 'Hesabım' : 'Giriş Yap' }}</span>
-        </NuxtLink>
-        <NuxtLink to="/favoriler" class="header__action">
-          <BaseIcon name="heart" />
-          <span v-if="favorites.count > 0" class="header__count">{{ favorites.count }}</span>
-        </NuxtLink>
-        <NuxtLink to="/sepet" class="header__action" @click.prevent="ui.openDrawer('mini-cart')">
-          <BaseIcon name="cart" />
+      <div class="header__icons">
+        <button type="button" class="header__btn" aria-label="Ara" @click="searchOpen = !searchOpen">
+          <BaseIcon name="search" :size="28" />
+        </button>
+        <button type="button" class="header__btn" aria-label="Menüyü aç" @click="ui.openDrawer('mobile-menu')">
+          <BaseIcon name="menu" :size="28" />
+        </button>
+        <button type="button" class="header__btn header__cart" aria-label="Sepeti aç" @click="ui.openDrawer('mini-cart')">
+          <BaseIcon name="cart" :size="28" />
           <span v-if="cart.count > 0" class="header__count">{{ cart.count }}</span>
-        </NuxtLink>
-      </nav>
+        </button>
+      </div>
     </div>
 
-    <nav class="header__categories" aria-label="Kategoriler">
-      <NuxtLink v-for="c in categories ?? []" :key="c.id" :to="`/kategori/${c.slug}`" class="header__category">
-        {{ c.name }}
-      </NuxtLink>
-    </nav>
+    <div v-if="searchOpen" class="header__search">
+      <SearchBar v-model="query" @submit="onSearch" />
+    </div>
   </header>
 </template>
 
 <style scoped>
-.header { border-bottom: 1px solid var(--color-border); background: #fff; position: sticky; top: 0; z-index: 50; }
-.header__top { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; gap: 16px; padding: 12px 16px; }
-.header__brand { font-size: 22px; font-weight: 800; color: var(--color-primary); white-space: nowrap; }
-.header__search { flex: 1; max-width: 560px; }
-.header__actions { display: flex; gap: 16px; margin-left: auto; }
-.header__action { position: relative; display: flex; align-items: center; gap: 6px; font-size: 14px; }
-.header__action:hover { color: var(--color-primary); }
+.header { position: sticky; top: 0; z-index: 50; background: var(--color-primary); color: #fff; }
+.header__bar { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 12px 20px; }
+.header__logo { display: flex; align-items: center; gap: 8px; font-size: 20px; font-weight: 700; letter-spacing: 0.06em; }
+.header__icons { display: flex; align-items: center; gap: 20px; }
+.header__btn { position: relative; border: none; background: transparent; color: #fff; cursor: pointer; padding: 0; display: flex; }
 .header__count {
-  position: absolute; top: -8px; right: -10px; min-width: 18px; height: 18px; padding: 0 4px;
-  border-radius: 999px; background: var(--color-primary); color: #fff; font-size: 11px; font-weight: 700;
+  position: absolute; top: -8px; right: -10px; min-width: 20px; height: 20px; padding: 0 5px;
+  border-radius: 999px; background: var(--color-success); color: #fff; font-size: 12px; font-weight: 700;
   display: flex; align-items: center; justify-content: center;
 }
-.header__menu { display: none; border: none; background: transparent; cursor: pointer; padding: 0; }
-.header__categories { max-width: 1200px; margin: 0 auto; display: flex; gap: 20px; padding: 0 16px 10px; overflow-x: auto; }
-.header__category { white-space: nowrap; font-size: 14px; font-weight: 600; }
-.header__category:hover { color: var(--color-primary); }
-
-@media (max-width: 768px) {
-  .header__menu { display: block; }
-  .header__categories { display: none; }
-  .header__action-label { display: none; }
-  .header__top { flex-wrap: wrap; }
-  .header__search { order: 3; flex-basis: 100%; max-width: none; }
-}
+.header__search { background: #fff; padding: 12px 20px; }
+.header__search > * { max-width: 1200px; margin: 0 auto; }
 </style>
