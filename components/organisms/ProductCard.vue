@@ -11,6 +11,8 @@ const favorites = useFavoritesStore()
 const toast = useToast()
 const { addProduct } = useCart()
 
+const discount = computed(() => discountPercent(props.product.price, props.product.oldPrice))
+
 const onFavorite = async () => {
   try {
     await favorites.toggle(props.product.id)
@@ -22,37 +24,57 @@ const onFavorite = async () => {
 
 <template>
   <article class="card">
-    <button
-      type="button"
-      class="card__fav"
-      :aria-label="favorites.has(product.id) ? 'Favorilerden çıkar' : 'Favorilere ekle'"
-      @click="onFavorite"
-    >
-      {{ favorites.has(product.id) ? '♥' : '♡' }}
-    </button>
+    <div class="card__media">
+      <NuxtLink :to="`/urun/${product.id}`" class="card__image">
+        <BaseImage :src="product.image" :alt="product.name" />
+      </NuxtLink>
 
-    <NuxtLink :to="`/urun/${product.id}`" class="card__link">
-      <BaseImage :src="product.image" :alt="product.name" />
-      <h3 class="card__name">{{ product.name }}</h3>
-    </NuxtLink>
+      <DiscountBadge v-if="discount > 0" :percent="discount" class="card__badge" />
 
-    <BaseRating :value="product.rating" :count="product.reviewCount" />
+      <button
+        type="button"
+        class="card__fav"
+        :aria-label="favorites.has(product.id) ? 'Favorilerden çıkar' : 'Favorilere ekle'"
+        @click="onFavorite"
+      >
+        {{ favorites.has(product.id) ? '♥' : '♡' }}
+      </button>
+
+      <button
+        type="button"
+        class="card__add"
+        :disabled="product.stock === 0"
+        :aria-label="`${product.name} sepete ekle`"
+        @click="addProduct(product)"
+      >
+        +
+      </button>
+    </div>
+
+    <NuxtLink :to="`/urun/${product.id}`" class="card__name">{{ product.name }}</NuxtLink>
     <ProductPrice :price="product.price" :old-price="product.oldPrice" />
-
-    <BaseButton block size="sm" :disabled="product.stock === 0" @click="addProduct(product)">
-      {{ product.stock === 0 ? 'Tükendi' : 'Sepete Ekle' }}
-    </BaseButton>
+    <p v-if="product.stock === 0" class="card__soldout">Tükendi</p>
   </article>
 </template>
 
 <style scoped>
-.card { position: relative; display: grid; gap: 8px; padding: 12px; border: 1px solid var(--color-border); border-radius: var(--radius); background: #fff; }
-.card__link { display: grid; gap: 8px; }
-.card__name { margin: 0; font-size: 15px; font-weight: 600; }
-.card__link:hover .card__name { color: var(--color-primary); }
+.card { display: grid; gap: 8px; align-content: start; }
+.card__media { position: relative; }
+.card__image { display: block; }
+.card__badge { position: absolute; left: 8px; bottom: 8px; }
 .card__fav {
-  position: absolute; top: 18px; right: 18px; z-index: 1; width: 32px; height: 32px;
+  position: absolute; top: 8px; right: 8px; width: 32px; height: 32px;
   border: none; border-radius: 50%; background: rgba(255, 255, 255, 0.9);
   color: var(--color-primary); font-size: 18px; cursor: pointer;
 }
+.card__add {
+  position: absolute; right: 8px; bottom: 8px; width: 40px; height: 40px;
+  border: 1px solid var(--color-border); border-radius: 50%; background: #fff;
+  font-size: 22px; line-height: 1; cursor: pointer;
+}
+.card__add:hover:not(:disabled) { background: var(--color-text); color: #fff; }
+.card__add:disabled { opacity: 0.4; cursor: not-allowed; }
+.card__name { font-size: 15px; }
+.card__name:hover { color: var(--color-primary); }
+.card__soldout { margin: 0; color: var(--color-danger); font-size: 13px; font-weight: 600; }
 </style>

@@ -54,7 +54,7 @@ const quantity = ref(1)
     />
 
     <div class="detail__main">
-      <ProductGallery :images="item.images" :alt="item.name" />
+      <ProductGallery :images="item.images" :alt="item.name" :discount="discountPercent(item.price, item.oldPrice)" />
 
       <div class="detail__info">
         <h1>{{ item.name }}</h1>
