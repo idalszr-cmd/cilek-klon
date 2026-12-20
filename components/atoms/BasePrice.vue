@@ -7,7 +7,7 @@ interface Props {
 const props = withDefaults(defineProps<Props>(), { oldValue: null })
 
 const format = (n: number): string =>
-  new Intl.NumberFormat('tr-TR', { style: 'currency', currency: 'TRY', maximumFractionDigits: 0 }).format(n)
+  `${new Intl.NumberFormat('tr-TR', { maximumFractionDigits: 0 }).format(n)} TL`
 
 const current = computed(() => format(props.value))
 const old = computed(() => (props.oldValue ? format(props.oldValue) : null))
@@ -21,7 +21,7 @@ const old = computed(() => (props.oldValue ? format(props.oldValue) : null))
 </template>
 
 <style scoped>
-.price { display: inline-flex; gap: 8px; align-items: baseline; }
-.price__current { font-weight: 700; color: var(--color-primary); font-size: 18px; }
-.price__old { color: var(--color-muted); text-decoration: line-through; font-size: 14px; }
+.price { display: inline-flex; flex-wrap: wrap; gap: 8px; align-items: baseline; }
+.price__current { font-weight: 600; font-size: 17px; }
+.price__old { color: var(--color-muted); text-decoration: line-through; font-size: 15px; }
 </style>

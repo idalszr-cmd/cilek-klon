@@ -31,7 +31,7 @@ const model = defineModel<string>({ default: '' })
   width: 100%;
   padding: 10px 12px;
   border: 1px solid var(--color-border);
-  border-radius: var(--radius);
+  border-radius: var(--radius-field);
   font-family: inherit;
   font-size: 15px;
 }
