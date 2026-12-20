@@ -101,3 +101,8 @@ Araç: Claude (sohbet)
 - **İstem:** cilek.com'un menü, ürün ve fiyat yapısına göre kategori ve örnek veriyi yeniden üret.
 - **Değerlendirme:** İlk veri modelini siteye bakmadan uydurmuştum (halı, oyuncak gibi olmayan kategoriler, gerçekçi olmayan fiyatlar). Ekran görüntülerine bakıp ürün türlerini kategori, koleksiyonları marka yerine koydum. Koleksiyon ve ürün adları telif kuralı gereği uyduruldu.
 - **Elle yapılan:** Hedef siteyi telefondan gezip ekran görüntüleri aldım, API uçlarını tarayıcıda doğruladım.
+
+## Kayıt 21 - Hedef siteye görsel yaklaştırma
+- **İstem:** cilek.com mobil ekran görüntülerine göre header, menü çekmecesi, ürün kartı, indirim rozeti ve fiyat biçimini yeniden yaz.
+- **Değerlendirme:** Renkler ekran görüntüsünden gözle tahmin edildi, yazı tipi bilinmediği için sistem yazı tipi kullanıldı. Logo kendi çizdiğimiz basit bir SVG, telif kuralı gereği hedef sitenin logosu kullanılmadı. Menü etiketleri aynı, koleksiyon ve ürün adları uydurma.
+- **Elle yapılan:** Menü, çekmeceler, koleksiyon sayfası ve kartları telefon ve masaüstü genişliğinde hedef sitenin ekran görüntüleriyle karşılaştırdım.
