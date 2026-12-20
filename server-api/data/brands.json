@@ -1,42 +1,50 @@
 [
   {
     "id": 1,
-    "name": "Minik Dünya",
-    "slug": "minik-dunya"
+    "name": "Lavanta",
+    "slug": "lavanta",
+    "segment": "Genç"
   },
   {
     "id": 2,
-    "name": "Yıldız Mobilya",
-    "slug": "yildiz-mobilya"
+    "name": "Meşe",
+    "slug": "mese",
+    "segment": "Genç"
   },
   {
     "id": 3,
-    "name": "Bulut Kids",
-    "slug": "bulut-kids"
+    "name": "Gökyüzü",
+    "slug": "gokyuzu",
+    "segment": "Genç"
   },
   {
     "id": 4,
-    "name": "Orman Ev",
-    "slug": "orman-ev"
+    "name": "Ormanlık",
+    "slug": "ormanlik",
+    "segment": "Montessori"
   },
   {
     "id": 5,
-    "name": "Papatya Home",
-    "slug": "papatya-home"
+    "name": "Roket",
+    "slug": "roket",
+    "segment": "Çocuk"
   },
   {
     "id": 6,
-    "name": "Gökkuşağı",
-    "slug": "gokkusagi"
+    "name": "Safari",
+    "slug": "safari",
+    "segment": "Çocuk"
   },
   {
     "id": 7,
-    "name": "Nar Design",
-    "slug": "nar-design"
+    "name": "Papatya Baby",
+    "slug": "papatya-baby",
+    "segment": "Bebek"
   },
   {
     "id": 8,
-    "name": "Şeker Oda",
-    "slug": "seker-oda"
+    "name": "Ceylan Baby",
+    "slug": "ceylan-baby",
+    "segment": "Bebek"
   }
 ]

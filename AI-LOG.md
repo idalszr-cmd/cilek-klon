@@ -96,3 +96,8 @@ Araç: Claude (sohbet)
 - **İstem:** Sepet sayfasını, ortak sipariş özeti organism'ini ve ui store ile yönetilen mini sepet çekmecesini yaz.
 - **Değerlendirme:** Çekmecenin açık/kapalı durumu ui store'da, böylece header ve başka bileşenler aynı yerden açabiliyor. CheckoutSummary hem sepette hem ödemede kullanılacak. Header değişikliğini sed ile yaptırdım, grep ile doğruladım.
 - **Elle yapılan:** Çekmece kapanma yollarını (dış tıklama, Esc, sayfa değişimi), boş sepet, kargo eşiği ve yenileme sonrası sepetin kalıcılığını denedim.
+
+## Kayıt 20 - Veri modelini hedef siteye göre düzeltme
+- **İstem:** cilek.com'un menü, ürün ve fiyat yapısına göre kategori ve örnek veriyi yeniden üret.
+- **Değerlendirme:** İlk veri modelini siteye bakmadan uydurmuştum (halı, oyuncak gibi olmayan kategoriler, gerçekçi olmayan fiyatlar). Ekran görüntülerine bakıp ürün türlerini kategori, koleksiyonları marka yerine koydum. Koleksiyon ve ürün adları telif kuralı gereği uyduruldu.
+- **Elle yapılan:** Hedef siteyi telefondan gezip ekran görüntüleri aldım, API uçlarını tarayıcıda doğruladım.

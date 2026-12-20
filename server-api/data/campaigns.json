@@ -1,20 +1,20 @@
 [
   {
     "id": 1,
-    "slug": "yilbasi-indirimi",
-    "title": "Yılbaşı İndirimi",
-    "discountPercent": 20
+    "slug": "yilsonu-indirimi",
+    "title": "Yılsonu İndirimi",
+    "discountPercent": 30
   },
   {
     "id": 2,
-    "slug": "bebek-odasi-firsati",
-    "title": "Bebek Odası Fırsatı",
-    "discountPercent": 15
+    "slug": "hediye-yatak-firsati",
+    "title": "Hediye Yatak Fırsatı",
+    "discountPercent": 25
   },
   {
     "id": 3,
-    "slug": "sezon-sonu",
-    "title": "Sezon Sonu Fırsatları",
-    "discountPercent": 30
+    "slug": "pesin-fiyat-avantaji",
+    "title": "Peşin Fiyat Avantajı",
+    "discountPercent": 20
   }
 ]

@@ -1,26 +1,26 @@
 [
   {
     "id": 1,
-    "title": "Yeni Sezon Çocuk Odaları",
-    "image": "https://placehold.co/1200x400?text=Banner+1",
-    "link": "/category/cocuk-odasi"
+    "title": "Yılsonu İndirimi",
+    "image": "https://placehold.co/1200x500?text=Yilsonu+Indirimi",
+    "link": "/kampanya/yilsonu-indirimi"
   },
   {
     "id": 2,
-    "title": "Yılbaşı İndirimi",
-    "image": "https://placehold.co/1200x400?text=Banner+2",
-    "link": "/campaign/yilbasi-indirimi"
+    "title": "Hediye Yatak Fırsatı",
+    "image": "https://placehold.co/1200x500?text=Hediye+Yatak",
+    "link": "/kampanya/hediye-yatak-firsati"
   },
   {
     "id": 3,
-    "title": "Bebek Odası Fırsatı",
-    "image": "https://placehold.co/1200x400?text=Banner+3",
-    "link": "/campaign/bebek-odasi-firsati"
+    "title": "Bebek Odası Koleksiyonları",
+    "image": "https://placehold.co/1200x500?text=Bebek+Odalari",
+    "link": "/kategori/bebek-karyolalari"
   },
   {
     "id": 4,
-    "title": "Aydınlatma Koleksiyonu",
-    "image": "https://placehold.co/1200x400?text=Banner+4",
-    "link": "/category/aydinlatma"
+    "title": "Aksesuarlar",
+    "image": "https://placehold.co/1200x500?text=Aksesuarlar",
+    "link": "/kategori/aydinlatmalar"
   }
 ]

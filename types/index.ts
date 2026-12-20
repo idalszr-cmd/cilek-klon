@@ -8,6 +8,7 @@ export interface Brand {
   id: number
   name: string
   slug: string
+  segment: string
 }
 
 export interface Campaign {
@@ -27,6 +28,7 @@ export interface Banner {
 export interface Product {
   id: number
   slug: string
+  code: string
   name: string
   categoryId: number
   brandId: number

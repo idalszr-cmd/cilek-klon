@@ -1,52 +1,72 @@
 [
   {
     "id": 1,
-    "name": "Bebek Odası",
-    "slug": "bebek-odasi"
+    "name": "Bebek Karyolaları",
+    "slug": "bebek-karyolalari"
   },
   {
     "id": 2,
-    "name": "Çocuk Odası",
-    "slug": "cocuk-odasi"
+    "name": "Karyolalar",
+    "slug": "karyolalar"
   },
   {
     "id": 3,
-    "name": "Genç Odası",
-    "slug": "genc-odasi"
+    "name": "Alt Karyolalar",
+    "slug": "alt-karyolalar"
   },
   {
     "id": 4,
-    "name": "Yatak",
-    "slug": "yatak"
+    "name": "Bazalar",
+    "slug": "bazalar"
   },
   {
     "id": 5,
-    "name": "Dekorasyon",
-    "slug": "dekorasyon"
+    "name": "Ranzalar",
+    "slug": "ranzalar"
   },
   {
     "id": 6,
-    "name": "Aydınlatma",
-    "slug": "aydinlatma"
+    "name": "Dolaplar",
+    "slug": "dolaplar"
   },
   {
     "id": 7,
-    "name": "Halı",
-    "slug": "hali"
+    "name": "Çalışma Masaları",
+    "slug": "calisma-masalari"
   },
   {
     "id": 8,
-    "name": "Tekstil",
-    "slug": "tekstil"
+    "name": "Kitaplıklar",
+    "slug": "kitapliklar"
   },
   {
     "id": 9,
-    "name": "Oyuncak",
-    "slug": "oyuncak"
+    "name": "Şifonyerler",
+    "slug": "sifonyerler"
   },
   {
     "id": 10,
-    "name": "Depolama",
-    "slug": "depolama"
+    "name": "Komodinler",
+    "slug": "komodinler"
+  },
+  {
+    "id": 11,
+    "name": "Nevresim Takımları",
+    "slug": "nevresim-takimlari"
+  },
+  {
+    "id": 12,
+    "name": "Yatak Örtüleri",
+    "slug": "yatak-ortuleri"
+  },
+  {
+    "id": 13,
+    "name": "Aydınlatmalar",
+    "slug": "aydinlatmalar"
+  },
+  {
+    "id": 14,
+    "name": "Aynalar",
+    "slug": "aynalar"
   }
 ]
