@@ -106,3 +106,8 @@ Araç: Claude (sohbet)
 - **İstem:** cilek.com mobil ekran görüntülerine göre header, menü çekmecesi, ürün kartı, indirim rozeti ve fiyat biçimini yeniden yaz.
 - **Değerlendirme:** Renkler ekran görüntüsünden gözle tahmin edildi, yazı tipi bilinmediği için sistem yazı tipi kullanıldı. Logo kendi çizdiğimiz basit bir SVG, telif kuralı gereği hedef sitenin logosu kullanılmadı. Menü etiketleri aynı, koleksiyon ve ürün adları uydurma.
 - **Elle yapılan:** Menü, çekmeceler, koleksiyon sayfası ve kartları telefon ve masaüstü genişliğinde hedef sitenin ekran görüntüleriyle karşılaştırdım.
+
+## Kayıt 22 - Masaüstü header, açılır menü ve sepet sayfası
+- **İstem:** cilek.com masaüstü ekran görüntülerine göre açılır menülü header'ı ve tablo düzenli sepet sayfasını yaz.
+- **Değerlendirme:** Menü açılışı JavaScript yerine CSS `:hover` ve `:focus-within` ile yapıldı, klavye ile de çalışıyor. Form alanı köşesi CSS değişkeniyle ayrıldı, ödeme sayfasında yuvarlak, diğerlerinde kare olacak. `lang=tr` olmadan büyük harf dönüşümü yanlış çıkıyordu, onu da ekledim.
+- **Elle yapılan:** Menü, sepet toplamları ve onay kutusu doğrulamasını geniş ve dar pencerede, hedef siteyle yan yana karşılaştırarak denedim.
