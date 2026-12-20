@@ -86,3 +86,8 @@ Araç: Claude (sohbet)
 - **İstem:** Filtre, sıralama ve sayfalama durumunu URL'de tutan kategori sayfasını ve FilterSidebar organism'ini yaz.
 - **Değerlendirme:** Durum URL'den okunuyor, sayfa yenilenince kaybolmuyor. Yükleme (skeleton), hata (tekrar dene) ve boş durum ekranları var. Filtre paneli marka listesini store'dan aldığı için organism.
 - **Elle yapılan:** Filtre, sıralama, sayfalama, boş sonuç ve API kapalıyken hata durumunu tarayıcıda denedim.
+
+## Kayıt 18 - Ürün detay sayfası ve yorumlar
+- **İstem:** Galeri, renk varyantı, miktar seçici, Firestore yorumları ve benzer ürünler içeren ürün detay sayfasını yaz.
+- **Değerlendirme:** Yorumlar sadece istemcide yükleniyor (Firebase eklentisi `.client.ts`), bu yüzden SSR'da hidrasyon uyuşmazlığı olmuyor. Tek alanlı `where` sorgusu kullanıldı, sıralama istemcide yapıldığı için Firestore'da bileşik indeks gerekmedi. Sayfa anahtarı `fullPath` yapılmazsa varyant değişince eski ürün kalıyordu.
+- **Elle yapılan:** Galeri, varyant geçişi, sepete ekleme, yorum doğrulaması ve 404 durumunu tarayıcıda denedim.
