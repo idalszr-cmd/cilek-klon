@@ -91,3 +91,8 @@ Araç: Claude (sohbet)
 - **İstem:** Galeri, renk varyantı, miktar seçici, Firestore yorumları ve benzer ürünler içeren ürün detay sayfasını yaz.
 - **Değerlendirme:** Yorumlar sadece istemcide yükleniyor (Firebase eklentisi `.client.ts`), bu yüzden SSR'da hidrasyon uyuşmazlığı olmuyor. Tek alanlı `where` sorgusu kullanıldı, sıralama istemcide yapıldığı için Firestore'da bileşik indeks gerekmedi. Sayfa anahtarı `fullPath` yapılmazsa varyant değişince eski ürün kalıyordu.
 - **Elle yapılan:** Galeri, varyant geçişi, sepete ekleme, yorum doğrulaması ve 404 durumunu tarayıcıda denedim.
+
+## Kayıt 19 - Sepet sayfası ve mini sepet çekmecesi
+- **İstem:** Sepet sayfasını, ortak sipariş özeti organism'ini ve ui store ile yönetilen mini sepet çekmecesini yaz.
+- **Değerlendirme:** Çekmecenin açık/kapalı durumu ui store'da, böylece header ve başka bileşenler aynı yerden açabiliyor. CheckoutSummary hem sepette hem ödemede kullanılacak. Header değişikliğini sed ile yaptırdım, grep ile doğruladım.
+- **Elle yapılan:** Çekmece kapanma yollarını (dış tıklama, Esc, sayfa değişimi), boş sepet, kargo eşiği ve yenileme sonrası sepetin kalıcılığını denedim.
