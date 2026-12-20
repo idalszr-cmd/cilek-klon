@@ -111,3 +111,5 @@ Araç: Claude (sohbet)
 - **İstem:** cilek.com masaüstü ekran görüntülerine göre açılır menülü header'ı ve tablo düzenli sepet sayfasını yaz.
 - **Değerlendirme:** Menü açılışı JavaScript yerine CSS `:hover` ve `:focus-within` ile yapıldı, klavye ile de çalışıyor. Form alanı köşesi CSS değişkeniyle ayrıldı, ödeme sayfasında yuvarlak, diğerlerinde kare olacak. `lang=tr` olmadan büyük harf dönüşümü yanlış çıkıyordu, onu da ekledim.
 - **Elle yapılan:** Menü, sepet toplamları ve onay kutusu doğrulamasını geniş ve dar pencerede, hedef siteyle yan yana karşılaştırarak denedim.
+[main 6c62ae7] docs: AI-LOG kayıt 22cat
+ 1 file changed, 5 insertions(+)
