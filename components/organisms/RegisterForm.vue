@@ -4,15 +4,19 @@ const emit = defineEmits<{ success: [] }>()
 const { register, loading, error } = useAuth()
 const toast = useToast()
 
+let currentPassword = (): string => ''
+
 const { values, errors, validateField, validate } = useFormValidation(
   { name: '', email: '', password: '', passwordAgain: '' },
   {
     name: [validators.required('Ad soyad zorunlu.'), validators.minLength(2)],
     email: [validators.required('E-posta adresi zorunlu.'), validators.email()],
     password: [validators.required('Şifre zorunlu.'), validators.minLength(6, 'Şifre en az 6 karakter olmalı.')],
-    passwordAgain: [(value) => value === values.password || 'Şifreler eşleşmiyor.'],
+    passwordAgain: [(value: string): string | true => value === currentPassword() || 'Şifreler eşleşmiyor.'],
   },
 )
+
+currentPassword = (): string => values.password
 
 const submit = async () => {
   if (!validate()) return
