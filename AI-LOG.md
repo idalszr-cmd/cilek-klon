@@ -113,3 +113,8 @@ Araç: Claude (sohbet)
 - **Elle yapılan:** Menü, sepet toplamları ve onay kutusu doğrulamasını geniş ve dar pencerede, hedef siteyle yan yana karşılaştırarak denedim.
 [main 6c62ae7] docs: AI-LOG kayıt 22cat
  1 file changed, 5 insertions(+)
+
+## Kayıt 23 - Hoca geri bildirimi, görseller ve kullanım haritası
+- **İstem:** Hocanın "görseller konuya uygun olmalı" ve "videoda parçaların nerede kullanıldığı gösterilmeli" geri bildirimlerine göre ürün görselleri ve bir kullanım haritası betiği yaz.
+- **Değerlendirme:** Gri yer tutucu kutuların yerine 14 ürün türü için kendi çizdiğimiz vektörel mobilya illüstrasyonları kullanıldı. Betikleri geçici bir klasörde sahte verilerle çalıştırıp çıktıyı görsel olarak kontrol ettim. Kullanım haritası, bileşen etiketlerini ve store çağrılarını tarayarak üretiliyor.
+- **Elle yapılan:** Betikleri projede çalıştırdım, görselleri tarayıcıda, haritayı terminalde kontrol ettim.

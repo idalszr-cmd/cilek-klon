@@ -10,7 +10,8 @@
     "generate": "nuxt generate",
     "postinstall": "nuxt prepare",
     "api": "tsx server-api/index.ts",
-    "seed": "node scripts/generate-data.mjs"
+    "seed": "node scripts/generate-data.mjs",
+    "harita": "node scripts/usage-map.mjs"
   },
   "keywords": [],
   "author": "",
