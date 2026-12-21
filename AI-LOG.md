@@ -111,8 +111,6 @@ Araç: Claude (sohbet)
 - **İstem:** cilek.com masaüstü ekran görüntülerine göre açılır menülü header'ı ve tablo düzenli sepet sayfasını yaz.
 - **Değerlendirme:** Menü açılışı JavaScript yerine CSS `:hover` ve `:focus-within` ile yapıldı, klavye ile de çalışıyor. Form alanı köşesi CSS değişkeniyle ayrıldı, ödeme sayfasında yuvarlak, diğerlerinde kare olacak. `lang=tr` olmadan büyük harf dönüşümü yanlış çıkıyordu, onu da ekledim.
 - **Elle yapılan:** Menü, sepet toplamları ve onay kutusu doğrulamasını geniş ve dar pencerede, hedef siteyle yan yana karşılaştırarak denedim.
-[main 6c62ae7] docs: AI-LOG kayıt 22cat
- 1 file changed, 5 insertions(+)
 
 ## Kayıt 23 - Hoca geri bildirimi, görseller ve kullanım haritası
 - **İstem:** Hocanın "görseller konuya uygun olmalı" ve "videoda parçaların nerede kullanıldığı gösterilmeli" geri bildirimlerine göre ürün görselleri ve bir kullanım haritası betiği yaz.
@@ -123,3 +121,28 @@ Araç: Claude (sohbet)
 - **İstem:** Hocanın "web sitesindeki görselleri alabilirsiniz, konuya uygun olmalı" açıklamasına göre ürün görsellerini gerçek fotoğraflarla değiştir.
 - **Değerlendirme:** Gereksinim belgesi hedef sitenin gerçek API'lerine otomatik istek atmayı yasakladığı için toplu indirme betiği yazılmadı. Her ürün türü için sitenin koleksiyon sayfasındaki ilk ürünün tek görseli seçildi (14 dosya, `public/images/products`). Bir betik (`npm run gorsel`) dosya adlarını ürün türüne göre eşleyip ürün verisine bağlıyor; renge özel ya da ikinci görsel dosyası varsa onu da kullanıyor. İndirilen görsellerin türüne uygunluğu tek tek göz ile kontrol edildi. Görseller eğitim amaçlıdır, cilek.com'dan alınmıştır ve yayımlanmayacaktır.
 - **Elle yapılan:** Kayıt sonrası sitede kartların ve ürün sayfalarının doğru görselle göründüğünü kontrol edeceğim.
+
+## Kayıt 25 - Kimlik doğrulama ve hesap alanı
+- **İstem:** Giriş, kayıt, şifre sıfırlama ve hesabım sayfalarını (profil, siparişler, adresler, yorumlar) mevcut bileşen ve store yapısına uygun yaz; giriş modalı ekle.
+- **Değerlendirme:** Formlar `useFormValidation` ile istemci tarafında doğrulanıyor. `auth` ve `guest` middleware'leri sunucuda erken dönüp istemcide `waitForAuth()` bekliyor, çünkü Firebase oturumu yalnızca tarayıcıda biliniyor. `redirect` parametresi yalnızca `/` ile başlayan yollara izin veriyor (açık yönlendirme açığı olmasın diye). Bu bölümde Firebase gerçek anahtarlarıyla denenmedi, yalnızca sayfaların açıldığı ve konsolda hata olmadığı kontrol edildi.
+- **Elle yapılan:** `.env` dosyasını kendim dolduracağım ve giriş, kayıt akışını uydurma bilgilerle deneyeceğim.
+
+## Kayıt 26 - Ödeme akışı, sipariş ve adresler
+- **İstem:** Adres, kargo ve ödeme adımlı ödeme sayfasını, sipariş onayını ve adres yönetimini yaz.
+- **Değerlendirme:** Kart bilgisi alınmıyor, yalnızca Kapıda Ödeme ve Havale/EFT var. TC kimlik alanı bilinçli olarak eklenmedi. Siparişler Firestore'a yalnızca sahibinin `userId` değeriyle yazılıyor ve `firestore.rules` istemcinin sipariş güncellemesini ve silmesini engelliyor. Sepet boşken `cart-not-empty` middleware'i ödemeye girişi engelliyor.
+- **Elle yapılan:** Ödeme akışını uydurma ad ve adresle uçtan uca deneyeceğim.
+
+## Kayıt 27 - Arama, kampanya, favoriler ve statik sayfalar
+- **İstem:** Arama, kampanya ve favoriler sayfalarını; hakkımızda, SSS, iletişim, mağaza, iade, gizlilik ve kullanım koşulları sayfalarını; 404 ve genel hata sayfasını yaz.
+- **Değerlendirme:** Filtre, sıralama ve sayfa numarası URL'den okunuyor. Statik içerik `utils/content.ts` içinde tutuluyor, sayfalar yalnızca `InfoBlock` ve `AccordionItem` ile gösteriyor. Hukuki metinler örnektir. Favoriler sayfasında önce `definePageMeta({ ssr: false })` kullanılmıştı, bunu `routeRules` içine taşıyıp tek yerden yönetilir hale getirdim. İletişim formu doğrulama yapıyor ama mesajı hiçbir yere göndermiyor.
+- **Elle yapılan:** Sayfaları tarayıcıda gezip başlıkları ve boş durumları kontrol edeceğim.
+
+## Kayıt 28 - Render stratejisi ve Firestore güvenlik kuralları
+- **İstem:** Sayfaları SSR, SSG ve CSR olarak dağıt ve Firestore'da her kullanıcının yalnızca kendi verisine erişebildiği kurallar yaz.
+- **Değerlendirme:** Katalog sayfaları SEO için SSR, değişmeyen içerik sayfaları SSG, kullanıcıya özel sayfalar CSR yapıldı. Gerekçeler README'de. `firestore.rules` içinde `users`, `carts`, `favorites` belge kimliği uid ile eşleşiyor; `addresses`, `orders` `userId` alanı ile; `reviews` herkese okunur, yalnızca sahibi yazar. Kuralları Firebase konsoluna ben yapıştırıp yayımlayacağım, test modundan çıkacağım.
+- **Elle yapılan:** Kuralları konsolda yayımlayıp başka hesapla veriye erişilemediğini deneyeceğim.
+
+## Kayıt 29 - Hızlı önizleme modalı ve mobil filtre çekmecesi
+- **İstem:** Gereksinim listesindeki hızlı ürün önizleme modalını ve mobil filtre panelini ekle.
+- **Değerlendirme:** Önizleme için `ui` store'una `quickViewProduct` ve `openQuickView` eklendi, modal `Teleport` ile gövdeye çiziliyor ve Esc ile kapanıyor. Filtre çekmecesi masaüstündeki `FilterSidebar` bileşenini yeniden kullanıyor, böylece iki yerde ayrı filtre kodu yok. Dokunmatik cihazlarda "Hızlı Bak" düğmesi gizli, çünkü üzerine gelme (hover) yok.
+- **Elle yapılan:** Telefon genişliğinde filtre çekmecesini ve önizleme modalını deneyeceğim.

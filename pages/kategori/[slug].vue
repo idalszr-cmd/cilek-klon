@@ -4,6 +4,7 @@ import type { ProductFilters, ProductQuery } from '~/types'
 const PAGE_SIZE = 6
 
 const route = useRoute()
+const ui = useUiStore()
 const catalog = useCatalogStore()
 const slug = computed(() => String(route.params.slug))
 
@@ -77,11 +78,16 @@ const setPage = (page: number) => {
     <h1>{{ category.name }}</h1>
 
     <div class="category__layout">
-      <FilterSidebar :filters="filters" @apply="applyFilters" @reset="resetFilters" />
+      <div class="category__desktop-filters">
+        <FilterSidebar :filters="filters" @apply="applyFilters" @reset="resetFilters" />
+      </div>
 
       <section>
         <div class="category__toolbar">
           <p class="category__count">{{ pagination?.total ?? 0 }} ürün</p>
+          <BaseButton class="category__filter-btn" variant="outline" size="sm" @click="ui.openDrawer('filters')">
+            Filtrele
+          </BaseButton>
           <div class="category__sort">
             <SortSelect :model-value="current.sort" @update:model-value="setSort" />
           </div>
@@ -119,6 +125,8 @@ const setPage = (page: number) => {
         </template>
       </section>
     </div>
+
+    <FilterDrawer :filters="filters" @apply="applyFilters" @reset="resetFilters" />
   </div>
 </template>
 
@@ -127,6 +135,7 @@ const setPage = (page: number) => {
 .category__toolbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
 .category__count { margin: 0; color: var(--color-muted); }
 .category__sort { width: 200px; }
+.category__filter-btn { display: none; }
 .category__pagination { margin-top: 24px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
 .skeleton-card { display: grid; gap: 8px; }
@@ -134,5 +143,7 @@ const setPage = (page: number) => {
 
 @media (max-width: 768px) {
   .category__layout { grid-template-columns: 1fr; }
+  .category__desktop-filters { display: none; }
+  .category__filter-btn { display: inline-block; }
 }
 </style>
