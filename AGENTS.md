@@ -25,7 +25,7 @@
 ## Yapılmaması Gerekenler
 - Options API kullanma.
 - Açık `any` kullanma.
-- Hedef sitenin logo, fotoğraf ve metinlerini kopyalama. Yer tutucu görsel kullan.
+- Hedef sitenin logo ve metinlerini kopyalama; logo olarak kendi çizdiğimiz çilek simgesi kullanılır. Ürün görselleri, hocanın açıklaması doğrultusunda yalnızca eğitim amacıyla ve konuya uygun olacak şekilde siteden elle alınabilir (public/images/products); toplu indirme betiği yazma.
 - Hedef sitenin gerçek API'sine istek atma (scraping yasak).
 - API anahtarı, Firebase gizli bilgisi veya kişisel veriyi koda ya da komutlara koyma. Gizli bilgiler `.env` içinde durur.
 - json-server gibi hazır API araçları kullanma, Express elle yazılır.
