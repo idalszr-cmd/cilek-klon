@@ -7,6 +7,20 @@ useSeoMeta({
 
 const { items, total, loading, setQuantity, remove } = useCart()
 const toast = useToast()
+const auth = useAuthStore()
+const ui = useUiStore()
+
+// Misafir ödemeye geçerken giriş modalı açılır, giriş bitince ödeme sayfasına gidilir
+const pendingCheckout = ref(false)
+watch(
+  () => auth.isLoggedIn,
+  (loggedIn) => {
+    if (loggedIn && pendingCheckout.value) {
+      pendingCheckout.value = false
+      navigateTo('/odeme')
+    }
+  },
+)
 
 const note = useState<string>('cart-note', () => '')
 const corporateInvoice = useState<boolean>('cart-corporate-invoice', () => false)
@@ -37,6 +51,11 @@ const goCheckout = () => {
     return
   }
   showAgreementError.value = false
+  if (!auth.isLoggedIn) {
+    pendingCheckout.value = true
+    ui.openModal('login')
+    return
+  }
   navigateTo('/odeme')
 }
 </script>

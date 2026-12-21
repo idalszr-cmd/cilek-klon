@@ -7,6 +7,7 @@
     <AppFooter />
     <MobileMenu />
     <MiniCart />
+    <AuthModal />
     <ToastContainer />
   </div>
 </template>
