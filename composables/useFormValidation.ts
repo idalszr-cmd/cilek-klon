@@ -4,6 +4,7 @@ export const validators = {
   required: (message = 'Bu alan zorunlu.'): Rule => (value) => value.trim() !== '' || message,
   email: (message = 'Geçerli bir e-posta adresi girin.'): Rule => (value) =>
     /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value) || message,
+  pattern: (regex: RegExp, message: string): Rule => (value) => regex.test(value.trim()) || message,
   minLength: (length: number, message?: string): Rule => (value) =>
     value.length >= length || (message ?? `En az ${length} karakter olmalı.`),
 }

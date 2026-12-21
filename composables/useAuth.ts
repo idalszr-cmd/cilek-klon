@@ -11,6 +11,7 @@ export const useAuth = () => {
     login: store.login,
     register: store.register,
     logout: store.logout,
+    updateName: store.updateName,
     resetPassword: store.resetPassword,
   }
 }

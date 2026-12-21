@@ -122,3 +122,59 @@ export interface Review {
   comment: string
   createdAt: number
 }
+
+export interface Address {
+  id: string
+  userId: string
+  title: string
+  fullName: string
+  phone: string
+  city: string
+  district: string
+  zip: string
+  line: string
+}
+
+export type AddressInput = Omit<Address, 'id' | 'userId'>
+
+export type ShippingMethod = 'standard' | 'store-pickup'
+export type PaymentMethod = 'cash-on-delivery' | 'bank-transfer'
+export type OrderStatus = 'received' | 'preparing' | 'shipped' | 'delivered'
+
+export interface Order {
+  id: string
+  userId: string
+  items: CartLine[]
+  address: AddressInput
+  shipping: ShippingMethod
+  payment: PaymentMethod
+  subtotal: number
+  shippingFee: number
+  total: number
+  note: string
+  status: OrderStatus
+  createdAt: number
+}
+
+export type OrderInput = Omit<Order, 'id' | 'userId' | 'status' | 'createdAt'>
+
+export interface FaqItem {
+  question: string
+  answer: string
+}
+
+export interface StoreInfo {
+  name: string
+  city: string
+  address: string
+  phone: string
+}
+
+export interface InfoSection {
+  heading: string
+  paragraphs: string[]
+}
+
+export interface ReviewWithProduct extends Review {
+  productName: string
+}

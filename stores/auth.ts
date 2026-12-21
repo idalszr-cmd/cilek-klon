@@ -86,6 +86,17 @@ export const useAuthStore = defineStore('auth', () => {
     })
   }
 
+  const updateName = (name: string) => {
+    const { $auth, $db } = useNuxtApp()
+    return run(async () => {
+      const current = $auth.currentUser
+      if (!current) return
+      await updateProfile(current, { displayName: name })
+      await setDoc(doc($db, 'users', current.uid), { name }, { merge: true })
+      if (user.value) user.value = { ...user.value, displayName: name }
+    })
+  }
+
   const resetPassword = (email: string) => {
     const { $auth } = useNuxtApp()
     return run(async () => {
@@ -93,5 +104,5 @@ export const useAuthStore = defineStore('auth', () => {
     })
   }
 
-  return { user, ready, loading, error, isLoggedIn, init, login, register, logout, resetPassword }
+  return { user, ready, loading, error, isLoggedIn, init, login, register, logout, updateName, resetPassword }
 })
