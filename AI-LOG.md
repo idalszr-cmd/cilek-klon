@@ -116,5 +116,10 @@ Araç: Claude (sohbet)
 
 ## Kayıt 23 - Hoca geri bildirimi, görseller ve kullanım haritası
 - **İstem:** Hocanın "görseller konuya uygun olmalı" ve "videoda parçaların nerede kullanıldığı gösterilmeli" geri bildirimlerine göre ürün görselleri ve bir kullanım haritası betiği yaz.
-- **Değerlendirme:** Gri yer tutucu kutuların yerine 14 ürün türü için kendi çizdiğimiz vektörel mobilya illüstrasyonları kullanıldı. Betikleri geçici bir klasörde sahte verilerle çalıştırıp çıktıyı görsel olarak kontrol ettim. Kullanım haritası, bileşen etiketlerini ve store çağrılarını tarayarak üretiliyor.
-- **Elle yapılan:** Betikleri projede çalıştırdım, görselleri tarayıcıda, haritayı terminalde kontrol ettim.
+- **Değerlendirme:** Gri yer tutucu kutular konuya uygun olmadığı için önce kendi çizdiğimiz mobilya illüstrasyonları denendi, sonra hocanın yeni açıklamasına göre bu yoldan vazgeçilip gerçek ürün görsellerine geçildi (Kayıt 24). Kullanım haritası betiği (`npm run harita`) bileşen etiketlerini ve store çağrılarını tarayarak `docs/KULLANIM-HARITASI.md` üretiyor; betiği geçici bir klasörde sahte projeyle çalıştırıp çıktıyı kontrol ettim.
+- **Elle yapılan:** Haritayı projede çalıştırıp çıktısını kontrol ettim.
+
+## Kayıt 24 - Gerçek ürün görselleri
+- **İstem:** Hocanın "web sitesindeki görselleri alabilirsiniz, konuya uygun olmalı" açıklamasına göre ürün görsellerini gerçek fotoğraflarla değiştir.
+- **Değerlendirme:** Gereksinim belgesi hedef sitenin gerçek API'lerine otomatik istek atmayı yasakladığı için toplu indirme betiği yazılmadı. Her ürün türü için sitenin koleksiyon sayfasındaki ilk ürünün tek görseli seçildi (14 dosya, `public/images/products`). Bir betik (`npm run gorsel`) dosya adlarını ürün türüne göre eşleyip ürün verisine bağlıyor; renge özel ya da ikinci görsel dosyası varsa onu da kullanıyor. İndirilen görsellerin türüne uygunluğu tek tek göz ile kontrol edildi. Görseller eğitim amaçlıdır, cilek.com'dan alınmıştır ve yayımlanmayacaktır.
+- **Elle yapılan:** Kayıt sonrası sitede kartların ve ürün sayfalarının doğru görselle göründüğünü kontrol edeceğim.

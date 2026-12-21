@@ -1,12 +1,26 @@
 <script setup lang="ts">
 useSeoMeta({
-  title: 'Sepetim | Çilek Klon',
+  title: 'Alışveriş Sepetiniz | Çilek Klon',
   description: 'Sepetinizdeki ürünleri inceleyin ve siparişinizi tamamlayın.',
   robots: 'noindex',
 })
 
-const { items, loading, setQuantity, remove } = useCart()
+const { items, total, loading, setQuantity, remove } = useCart()
 const toast = useToast()
+
+const note = useState<string>('cart-note', () => '')
+const corporateInvoice = useState<boolean>('cart-corporate-invoice', () => false)
+const acceptedContract = ref(false)
+const acceptedPrivacy = ref(false)
+const showAgreementError = ref(false)
+
+const updateQuantity = async (productId: number, quantity: number) => {
+  try {
+    await setQuantity(productId, quantity)
+  } catch {
+    toast.error('Miktar güncellenemedi, tekrar deneyin.')
+  }
+}
 
 const removeItem = async (productId: number, name: string) => {
   try {
@@ -17,45 +31,91 @@ const removeItem = async (productId: number, name: string) => {
   }
 }
 
-const goCheckout = () => navigateTo('/odeme')
+const goCheckout = () => {
+  if (!acceptedContract.value || !acceptedPrivacy.value) {
+    showAgreementError.value = true
+    return
+  }
+  showAgreementError.value = false
+  navigateTo('/odeme')
+}
 </script>
 
 <template>
-  <div>
-    <Breadcrumb :items="[{ label: 'Ana Sayfa', to: '/' }, { label: 'Sepetim' }]" />
-    <h1>Sepetim</h1>
+  <div class="cart">
+    <h1 class="cart__title">Sepet</h1>
+    <NuxtLink to="/" class="cart__continue">Alışverişe devam et</NuxtLink>
 
     <BaseSpinner v-if="loading" />
 
-    <div v-else-if="items.length === 0" class="empty">
-      <p>Sepetiniz şu an boş.</p>
-      <NuxtLink to="/"><BaseButton>Alışverişe Başla</BaseButton></NuxtLink>
-    </div>
+    <p v-else-if="items.length === 0" class="cart__empty">Sepetiniz boş.</p>
 
-    <div v-else class="cart">
-      <div class="cart__items">
-        <template v-for="(i, index) in items" :key="i.productId">
-          <CartItem
-            :item="i"
-            @update-quantity="setQuantity(i.productId, $event)"
-            @remove="removeItem(i.productId, i.name)"
-          />
-          <BaseDivider v-if="index < items.length - 1" />
-        </template>
+    <template v-else>
+      <div class="cart__head">
+        <span />
+        <span />
+        <span class="cart__label">Adet</span>
+        <span class="cart__label cart__label--right">Toplam</span>
       </div>
 
-      <CheckoutSummary>
-        <BaseButton block @click="goCheckout">Ödemeye Geç</BaseButton>
-      </CheckoutSummary>
-    </div>
+      <CartRow
+        v-for="i in items"
+        :key="i.productId"
+        :item="i"
+        @update-quantity="updateQuantity(i.productId, $event)"
+        @remove="removeItem(i.productId, i.name)"
+      />
+
+      <div class="cart__footer">
+        <div class="cart__note">
+          <label class="cart__label" for="order-note">Sipariş Notu</label>
+          <BaseTextarea id="order-note" v-model="note" :rows="5" />
+        </div>
+
+        <div class="cart__checkout">
+          <div class="cart__subtotal">
+            <span class="cart__label">Alt Toplam</span>
+            <BasePrice :value="total" />
+          </div>
+          <p class="cart__shipping">Kargo ve diğer bilgileriniz ödeme sayfasında tanımlanır.</p>
+
+          <BaseCheckbox v-model="acceptedContract">
+            <strong>Mesafeli Satış Sözleşmesi'ni okudum, onayladım</strong>
+          </BaseCheckbox>
+          <BaseCheckbox v-model="acceptedPrivacy">
+            <strong>İnternet Sitesi Aydınlatma Metni'ni okudum</strong>
+          </BaseCheckbox>
+          <p v-if="showAgreementError" class="cart__error">Devam etmek için iki metni de onaylamalısınız.</p>
+
+          <BaseButton variant="outline" size="lg" block @click="goCheckout">Ödeme adımına geç</BaseButton>
+
+          <BaseCheckbox v-model="corporateInvoice">Kurumsal Fatura için Tıklayınız.</BaseCheckbox>
+        </div>
+      </div>
+    </template>
   </div>
 </template>
 
 <style scoped>
-.cart { display: grid; grid-template-columns: 1fr 340px; gap: 32px; margin-top: 16px; }
-.empty { display: grid; gap: 12px; justify-items: start; padding: 32px 0; }
+.cart { max-width: 780px; margin: 0 auto; }
+.cart__title { text-align: center; font-size: 34px; margin: 16px 0 4px; }
+.cart__continue { display: block; width: fit-content; margin: 0 auto 40px; border-bottom: 2px solid var(--color-border); font-size: 18px; }
+.cart__empty { text-align: center; color: var(--color-muted); }
+.cart__head { display: grid; grid-template-columns: 126px 1fr 160px 140px; gap: 16px; padding-bottom: 16px; }
+.cart__label { text-transform: uppercase; letter-spacing: 0.18em; font-size: 14px; font-weight: 500; }
+.cart__label--right { text-align: right; }
+.cart__footer { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; padding-top: 32px; border-top: 1px solid var(--color-border); }
+.cart__note { display: grid; gap: 12px; align-content: start; }
+.cart__checkout { display: grid; gap: 14px; justify-items: end; align-content: start; }
+.cart__checkout > :deep(.btn) { justify-self: stretch; }
+.cart__subtotal { display: flex; justify-content: space-between; align-items: baseline; width: 100%; }
+.cart__shipping { margin: 0; font-size: 13px; color: var(--color-muted); text-align: right; }
+.cart__error { margin: 0; color: var(--color-danger); font-size: 14px; text-align: right; }
 
 @media (max-width: 768px) {
-  .cart { grid-template-columns: 1fr; }
+  .cart__head { display: none; }
+  .cart__footer { grid-template-columns: 1fr; }
+  .cart__checkout { justify-items: start; }
+  .cart__shipping, .cart__error { text-align: left; }
 }
 </style>

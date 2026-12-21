@@ -13,11 +13,9 @@
     "reviewCount": 52,
     "stock": 29,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Lavanta%20Karyola%20(90x190%20cm)",
+    "image": "/images/products/karyolalar.webp",
     "images": [
-      "https://placehold.co/600x600?text=Lavanta%20Karyola%20(90x190%20cm)%201",
-      "https://placehold.co/600x600?text=Lavanta%20Karyola%20(90x190%20cm)%202",
-      "https://placehold.co/600x600?text=Lavanta%20Karyola%20(90x190%20cm)%203"
+      "/images/products/karyolalar.webp"
     ],
     "description": "Lavanta Karyola (90x190 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -35,11 +33,9 @@
     "reviewCount": 136,
     "stock": 28,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Lavanta%20Geni%C5%9F%20Karyola%20(120x200%20cm)",
+    "image": "/images/products/karyolalar.webp",
     "images": [
-      "https://placehold.co/600x600?text=Lavanta%20Geni%C5%9F%20Karyola%20(120x200%20cm)%201",
-      "https://placehold.co/600x600?text=Lavanta%20Geni%C5%9F%20Karyola%20(120x200%20cm)%202",
-      "https://placehold.co/600x600?text=Lavanta%20Geni%C5%9F%20Karyola%20(120x200%20cm)%203"
+      "/images/products/karyolalar.webp"
     ],
     "description": "Lavanta Geniş Karyola (120x200 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -57,11 +53,9 @@
     "reviewCount": 93,
     "stock": 29,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Lavanta%20Alt%20Karyola%20(90x190%20cm)",
+    "image": "/images/products/alt-karyolalar.webp",
     "images": [
-      "https://placehold.co/600x600?text=Lavanta%20Alt%20Karyola%20(90x190%20cm)%201",
-      "https://placehold.co/600x600?text=Lavanta%20Alt%20Karyola%20(90x190%20cm)%202",
-      "https://placehold.co/600x600?text=Lavanta%20Alt%20Karyola%20(90x190%20cm)%203"
+      "/images/products/alt-karyolalar.webp"
     ],
     "description": "Lavanta Alt Karyola (90x190 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -79,11 +73,9 @@
     "reviewCount": 231,
     "stock": 33,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Lavanta%20Baza%20(90x190%20cm)",
+    "image": "/images/products/bazalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Lavanta%20Baza%20(90x190%20cm)%201",
-      "https://placehold.co/600x600?text=Lavanta%20Baza%20(90x190%20cm)%202",
-      "https://placehold.co/600x600?text=Lavanta%20Baza%20(90x190%20cm)%203"
+      "/images/products/bazalar.jpg"
     ],
     "description": "Lavanta Baza (90x190 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -101,11 +93,9 @@
     "reviewCount": 161,
     "stock": 23,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Lavanta%20Geni%C5%9F%20Baza%20(120x200%20cm)",
+    "image": "/images/products/bazalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Lavanta%20Geni%C5%9F%20Baza%20(120x200%20cm)%201",
-      "https://placehold.co/600x600?text=Lavanta%20Geni%C5%9F%20Baza%20(120x200%20cm)%202",
-      "https://placehold.co/600x600?text=Lavanta%20Geni%C5%9F%20Baza%20(120x200%20cm)%203"
+      "/images/products/bazalar.jpg"
     ],
     "description": "Lavanta Geniş Baza (120x200 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -123,11 +113,9 @@
     "reviewCount": 84,
     "stock": 34,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Lavanta%20Ranza",
+    "image": "/images/products/ranzalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Lavanta%20Ranza%201",
-      "https://placehold.co/600x600?text=Lavanta%20Ranza%202",
-      "https://placehold.co/600x600?text=Lavanta%20Ranza%203"
+      "/images/products/ranzalar.jpg"
     ],
     "description": "Lavanta Ranza için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -145,11 +133,9 @@
     "reviewCount": 74,
     "stock": 38,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Lavanta%20Dolap",
+    "image": "/images/products/dolaplar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Lavanta%20Dolap%201",
-      "https://placehold.co/600x600?text=Lavanta%20Dolap%202",
-      "https://placehold.co/600x600?text=Lavanta%20Dolap%203"
+      "/images/products/dolaplar.jpg"
     ],
     "description": "Lavanta Dolap için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -167,11 +153,9 @@
     "reviewCount": 14,
     "stock": 11,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Lavanta%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1",
+    "image": "/images/products/calisma-masalari.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Lavanta%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1%201",
-      "https://placehold.co/600x600?text=Lavanta%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1%202",
-      "https://placehold.co/600x600?text=Lavanta%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1%203"
+      "/images/products/calisma-masalari.jpg"
     ],
     "description": "Lavanta Çalışma Masası için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -189,11 +173,9 @@
     "reviewCount": 228,
     "stock": 2,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Lavanta%20Kitapl%C4%B1k",
+    "image": "/images/products/kitapliklar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Lavanta%20Kitapl%C4%B1k%201",
-      "https://placehold.co/600x600?text=Lavanta%20Kitapl%C4%B1k%202",
-      "https://placehold.co/600x600?text=Lavanta%20Kitapl%C4%B1k%203"
+      "/images/products/kitapliklar.jpg"
     ],
     "description": "Lavanta Kitaplık için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -211,11 +193,9 @@
     "reviewCount": 129,
     "stock": 6,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Lavanta%20%C5%9Eifonyer",
+    "image": "/images/products/sifonyerler.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Lavanta%20%C5%9Eifonyer%201",
-      "https://placehold.co/600x600?text=Lavanta%20%C5%9Eifonyer%202",
-      "https://placehold.co/600x600?text=Lavanta%20%C5%9Eifonyer%203"
+      "/images/products/sifonyerler.jpg"
     ],
     "description": "Lavanta Şifonyer için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -233,11 +213,9 @@
     "reviewCount": 83,
     "stock": 21,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Lavanta%20Komodin",
+    "image": "/images/products/komodinler.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Lavanta%20Komodin%201",
-      "https://placehold.co/600x600?text=Lavanta%20Komodin%202",
-      "https://placehold.co/600x600?text=Lavanta%20Komodin%203"
+      "/images/products/komodinler.jpg"
     ],
     "description": "Lavanta Komodin için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -255,11 +233,9 @@
     "reviewCount": 216,
     "stock": 26,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Lavanta%20Nevresim%20Tak%C4%B1m%C4%B1",
+    "image": "/images/products/nevresim-takimlari.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Lavanta%20Nevresim%20Tak%C4%B1m%C4%B1%201",
-      "https://placehold.co/600x600?text=Lavanta%20Nevresim%20Tak%C4%B1m%C4%B1%202",
-      "https://placehold.co/600x600?text=Lavanta%20Nevresim%20Tak%C4%B1m%C4%B1%203"
+      "/images/products/nevresim-takimlari.jpg"
     ],
     "description": "Lavanta Nevresim Takımı için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -277,11 +253,9 @@
     "reviewCount": 235,
     "stock": 16,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Lavanta%20Yatak%20%C3%96rt%C3%BCs%C3%BC",
+    "image": "/images/products/yatak-ortuleri.png",
     "images": [
-      "https://placehold.co/600x600?text=Lavanta%20Yatak%20%C3%96rt%C3%BCs%C3%BC%201",
-      "https://placehold.co/600x600?text=Lavanta%20Yatak%20%C3%96rt%C3%BCs%C3%BC%202",
-      "https://placehold.co/600x600?text=Lavanta%20Yatak%20%C3%96rt%C3%BCs%C3%BC%203"
+      "/images/products/yatak-ortuleri.png"
     ],
     "description": "Lavanta Yatak Örtüsü için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -299,11 +273,9 @@
     "reviewCount": 82,
     "stock": 16,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Lavanta%20Ayd%C4%B1nlatma",
+    "image": "/images/products/aydinlatmalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Lavanta%20Ayd%C4%B1nlatma%201",
-      "https://placehold.co/600x600?text=Lavanta%20Ayd%C4%B1nlatma%202",
-      "https://placehold.co/600x600?text=Lavanta%20Ayd%C4%B1nlatma%203"
+      "/images/products/aydinlatmalar.jpg"
     ],
     "description": "Lavanta Aydınlatma için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -321,11 +293,9 @@
     "reviewCount": 205,
     "stock": 3,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Lavanta%20Ayna",
+    "image": "/images/products/aynalar.png",
     "images": [
-      "https://placehold.co/600x600?text=Lavanta%20Ayna%201",
-      "https://placehold.co/600x600?text=Lavanta%20Ayna%202",
-      "https://placehold.co/600x600?text=Lavanta%20Ayna%203"
+      "/images/products/aynalar.png"
     ],
     "description": "Lavanta Ayna için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -343,11 +313,9 @@
     "reviewCount": 55,
     "stock": 25,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Me%C5%9Fe%20Karyola%20(90x190%20cm)",
+    "image": "/images/products/karyolalar.webp",
     "images": [
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Karyola%20(90x190%20cm)%201",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Karyola%20(90x190%20cm)%202",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Karyola%20(90x190%20cm)%203"
+      "/images/products/karyolalar.webp"
     ],
     "description": "Meşe Karyola (90x190 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -365,11 +333,9 @@
     "reviewCount": 231,
     "stock": 36,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Me%C5%9Fe%20Geni%C5%9F%20Karyola%20(120x200%20cm)",
+    "image": "/images/products/karyolalar.webp",
     "images": [
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Geni%C5%9F%20Karyola%20(120x200%20cm)%201",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Geni%C5%9F%20Karyola%20(120x200%20cm)%202",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Geni%C5%9F%20Karyola%20(120x200%20cm)%203"
+      "/images/products/karyolalar.webp"
     ],
     "description": "Meşe Geniş Karyola (120x200 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -387,11 +353,9 @@
     "reviewCount": 191,
     "stock": 11,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Me%C5%9Fe%20Alt%20Karyola%20(90x190%20cm)",
+    "image": "/images/products/alt-karyolalar.webp",
     "images": [
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Alt%20Karyola%20(90x190%20cm)%201",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Alt%20Karyola%20(90x190%20cm)%202",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Alt%20Karyola%20(90x190%20cm)%203"
+      "/images/products/alt-karyolalar.webp"
     ],
     "description": "Meşe Alt Karyola (90x190 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -409,11 +373,9 @@
     "reviewCount": 154,
     "stock": 9,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Me%C5%9Fe%20Baza%20(90x190%20cm)",
+    "image": "/images/products/bazalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Baza%20(90x190%20cm)%201",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Baza%20(90x190%20cm)%202",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Baza%20(90x190%20cm)%203"
+      "/images/products/bazalar.jpg"
     ],
     "description": "Meşe Baza (90x190 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -431,11 +393,9 @@
     "reviewCount": 221,
     "stock": 9,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Me%C5%9Fe%20Geni%C5%9F%20Baza%20(120x200%20cm)",
+    "image": "/images/products/bazalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Geni%C5%9F%20Baza%20(120x200%20cm)%201",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Geni%C5%9F%20Baza%20(120x200%20cm)%202",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Geni%C5%9F%20Baza%20(120x200%20cm)%203"
+      "/images/products/bazalar.jpg"
     ],
     "description": "Meşe Geniş Baza (120x200 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -453,11 +413,9 @@
     "reviewCount": 122,
     "stock": 0,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Me%C5%9Fe%20Ranza",
+    "image": "/images/products/ranzalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Ranza%201",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Ranza%202",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Ranza%203"
+      "/images/products/ranzalar.jpg"
     ],
     "description": "Meşe Ranza için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -475,11 +433,9 @@
     "reviewCount": 5,
     "stock": 36,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Me%C5%9Fe%20Dolap",
+    "image": "/images/products/dolaplar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Dolap%201",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Dolap%202",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Dolap%203"
+      "/images/products/dolaplar.jpg"
     ],
     "description": "Meşe Dolap için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -497,11 +453,9 @@
     "reviewCount": 170,
     "stock": 10,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Me%C5%9Fe%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1",
+    "image": "/images/products/calisma-masalari.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1%201",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1%202",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1%203"
+      "/images/products/calisma-masalari.jpg"
     ],
     "description": "Meşe Çalışma Masası için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -519,11 +473,9 @@
     "reviewCount": 193,
     "stock": 28,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Me%C5%9Fe%20Kitapl%C4%B1k",
+    "image": "/images/products/kitapliklar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Kitapl%C4%B1k%201",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Kitapl%C4%B1k%202",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Kitapl%C4%B1k%203"
+      "/images/products/kitapliklar.jpg"
     ],
     "description": "Meşe Kitaplık için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -541,11 +493,9 @@
     "reviewCount": 230,
     "stock": 5,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Me%C5%9Fe%20%C5%9Eifonyer",
+    "image": "/images/products/sifonyerler.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20%C5%9Eifonyer%201",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20%C5%9Eifonyer%202",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20%C5%9Eifonyer%203"
+      "/images/products/sifonyerler.jpg"
     ],
     "description": "Meşe Şifonyer için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -563,11 +513,9 @@
     "reviewCount": 221,
     "stock": 35,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Me%C5%9Fe%20Komodin",
+    "image": "/images/products/komodinler.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Komodin%201",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Komodin%202",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Komodin%203"
+      "/images/products/komodinler.jpg"
     ],
     "description": "Meşe Komodin için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -585,11 +533,9 @@
     "reviewCount": 105,
     "stock": 10,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Me%C5%9Fe%20Nevresim%20Tak%C4%B1m%C4%B1",
+    "image": "/images/products/nevresim-takimlari.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Nevresim%20Tak%C4%B1m%C4%B1%201",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Nevresim%20Tak%C4%B1m%C4%B1%202",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Nevresim%20Tak%C4%B1m%C4%B1%203"
+      "/images/products/nevresim-takimlari.jpg"
     ],
     "description": "Meşe Nevresim Takımı için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -607,11 +553,9 @@
     "reviewCount": 58,
     "stock": 16,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Me%C5%9Fe%20Yatak%20%C3%96rt%C3%BCs%C3%BC",
+    "image": "/images/products/yatak-ortuleri.png",
     "images": [
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Yatak%20%C3%96rt%C3%BCs%C3%BC%201",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Yatak%20%C3%96rt%C3%BCs%C3%BC%202",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Yatak%20%C3%96rt%C3%BCs%C3%BC%203"
+      "/images/products/yatak-ortuleri.png"
     ],
     "description": "Meşe Yatak Örtüsü için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -629,11 +573,9 @@
     "reviewCount": 184,
     "stock": 13,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Me%C5%9Fe%20Ayd%C4%B1nlatma",
+    "image": "/images/products/aydinlatmalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Ayd%C4%B1nlatma%201",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Ayd%C4%B1nlatma%202",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Ayd%C4%B1nlatma%203"
+      "/images/products/aydinlatmalar.jpg"
     ],
     "description": "Meşe Aydınlatma için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -651,11 +593,9 @@
     "reviewCount": 247,
     "stock": 40,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Me%C5%9Fe%20Ayna",
+    "image": "/images/products/aynalar.png",
     "images": [
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Ayna%201",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Ayna%202",
-      "https://placehold.co/600x600?text=Me%C5%9Fe%20Ayna%203"
+      "/images/products/aynalar.png"
     ],
     "description": "Meşe Ayna için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -673,11 +613,9 @@
     "reviewCount": 50,
     "stock": 26,
     "color": "Gri",
-    "image": "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Karyola%20(90x190%20cm)",
+    "image": "/images/products/karyolalar.webp",
     "images": [
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Karyola%20(90x190%20cm)%201",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Karyola%20(90x190%20cm)%202",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Karyola%20(90x190%20cm)%203"
+      "/images/products/karyolalar.webp"
     ],
     "description": "Gökyüzü Karyola (90x190 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -695,11 +633,9 @@
     "reviewCount": 237,
     "stock": 19,
     "color": "Gri",
-    "image": "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Geni%C5%9F%20Karyola%20(120x200%20cm)",
+    "image": "/images/products/karyolalar.webp",
     "images": [
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Geni%C5%9F%20Karyola%20(120x200%20cm)%201",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Geni%C5%9F%20Karyola%20(120x200%20cm)%202",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Geni%C5%9F%20Karyola%20(120x200%20cm)%203"
+      "/images/products/karyolalar.webp"
     ],
     "description": "Gökyüzü Geniş Karyola (120x200 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -717,11 +653,9 @@
     "reviewCount": 130,
     "stock": 23,
     "color": "Gri",
-    "image": "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Alt%20Karyola%20(90x190%20cm)",
+    "image": "/images/products/alt-karyolalar.webp",
     "images": [
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Alt%20Karyola%20(90x190%20cm)%201",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Alt%20Karyola%20(90x190%20cm)%202",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Alt%20Karyola%20(90x190%20cm)%203"
+      "/images/products/alt-karyolalar.webp"
     ],
     "description": "Gökyüzü Alt Karyola (90x190 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -739,11 +673,9 @@
     "reviewCount": 188,
     "stock": 1,
     "color": "Gri",
-    "image": "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Baza%20(90x190%20cm)",
+    "image": "/images/products/bazalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Baza%20(90x190%20cm)%201",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Baza%20(90x190%20cm)%202",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Baza%20(90x190%20cm)%203"
+      "/images/products/bazalar.jpg"
     ],
     "description": "Gökyüzü Baza (90x190 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -761,11 +693,9 @@
     "reviewCount": 73,
     "stock": 9,
     "color": "Gri",
-    "image": "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Geni%C5%9F%20Baza%20(120x200%20cm)",
+    "image": "/images/products/bazalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Geni%C5%9F%20Baza%20(120x200%20cm)%201",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Geni%C5%9F%20Baza%20(120x200%20cm)%202",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Geni%C5%9F%20Baza%20(120x200%20cm)%203"
+      "/images/products/bazalar.jpg"
     ],
     "description": "Gökyüzü Geniş Baza (120x200 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -783,11 +713,9 @@
     "reviewCount": 206,
     "stock": 37,
     "color": "Gri",
-    "image": "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Ranza",
+    "image": "/images/products/ranzalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Ranza%201",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Ranza%202",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Ranza%203"
+      "/images/products/ranzalar.jpg"
     ],
     "description": "Gökyüzü Ranza için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -805,11 +733,9 @@
     "reviewCount": 6,
     "stock": 31,
     "color": "Gri",
-    "image": "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Dolap",
+    "image": "/images/products/dolaplar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Dolap%201",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Dolap%202",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Dolap%203"
+      "/images/products/dolaplar.jpg"
     ],
     "description": "Gökyüzü Dolap için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -827,11 +753,9 @@
     "reviewCount": 9,
     "stock": 5,
     "color": "Gri",
-    "image": "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1",
+    "image": "/images/products/calisma-masalari.jpg",
     "images": [
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1%201",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1%202",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1%203"
+      "/images/products/calisma-masalari.jpg"
     ],
     "description": "Gökyüzü Çalışma Masası için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -849,11 +773,9 @@
     "reviewCount": 151,
     "stock": 38,
     "color": "Gri",
-    "image": "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Kitapl%C4%B1k",
+    "image": "/images/products/kitapliklar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Kitapl%C4%B1k%201",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Kitapl%C4%B1k%202",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Kitapl%C4%B1k%203"
+      "/images/products/kitapliklar.jpg"
     ],
     "description": "Gökyüzü Kitaplık için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -871,11 +793,9 @@
     "reviewCount": 61,
     "stock": 18,
     "color": "Gri",
-    "image": "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20%C5%9Eifonyer",
+    "image": "/images/products/sifonyerler.jpg",
     "images": [
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20%C5%9Eifonyer%201",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20%C5%9Eifonyer%202",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20%C5%9Eifonyer%203"
+      "/images/products/sifonyerler.jpg"
     ],
     "description": "Gökyüzü Şifonyer için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -893,11 +813,9 @@
     "reviewCount": 99,
     "stock": 17,
     "color": "Gri",
-    "image": "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Komodin",
+    "image": "/images/products/komodinler.jpg",
     "images": [
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Komodin%201",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Komodin%202",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Komodin%203"
+      "/images/products/komodinler.jpg"
     ],
     "description": "Gökyüzü Komodin için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -915,11 +833,9 @@
     "reviewCount": 38,
     "stock": 37,
     "color": "Gri",
-    "image": "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Nevresim%20Tak%C4%B1m%C4%B1",
+    "image": "/images/products/nevresim-takimlari.jpg",
     "images": [
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Nevresim%20Tak%C4%B1m%C4%B1%201",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Nevresim%20Tak%C4%B1m%C4%B1%202",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Nevresim%20Tak%C4%B1m%C4%B1%203"
+      "/images/products/nevresim-takimlari.jpg"
     ],
     "description": "Gökyüzü Nevresim Takımı için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -937,11 +853,9 @@
     "reviewCount": 42,
     "stock": 3,
     "color": "Gri",
-    "image": "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Yatak%20%C3%96rt%C3%BCs%C3%BC",
+    "image": "/images/products/yatak-ortuleri.png",
     "images": [
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Yatak%20%C3%96rt%C3%BCs%C3%BC%201",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Yatak%20%C3%96rt%C3%BCs%C3%BC%202",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Yatak%20%C3%96rt%C3%BCs%C3%BC%203"
+      "/images/products/yatak-ortuleri.png"
     ],
     "description": "Gökyüzü Yatak Örtüsü için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -959,11 +873,9 @@
     "reviewCount": 120,
     "stock": 40,
     "color": "Gri",
-    "image": "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Ayd%C4%B1nlatma",
+    "image": "/images/products/aydinlatmalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Ayd%C4%B1nlatma%201",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Ayd%C4%B1nlatma%202",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Ayd%C4%B1nlatma%203"
+      "/images/products/aydinlatmalar.jpg"
     ],
     "description": "Gökyüzü Aydınlatma için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -981,11 +893,9 @@
     "reviewCount": 1,
     "stock": 16,
     "color": "Gri",
-    "image": "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Ayna",
+    "image": "/images/products/aynalar.png",
     "images": [
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Ayna%201",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Ayna%202",
-      "https://placehold.co/600x600?text=G%C3%B6ky%C3%BCz%C3%BC%20Ayna%203"
+      "/images/products/aynalar.png"
     ],
     "description": "Gökyüzü Ayna için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1003,11 +913,9 @@
     "reviewCount": 191,
     "stock": 17,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Karyola%20(90x190%20cm)",
+    "image": "/images/products/karyolalar.webp",
     "images": [
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Karyola%20(90x190%20cm)%201",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Karyola%20(90x190%20cm)%202",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Karyola%20(90x190%20cm)%203"
+      "/images/products/karyolalar.webp"
     ],
     "description": "Ormanlık Karyola (90x190 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1025,11 +933,9 @@
     "reviewCount": 166,
     "stock": 23,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Geni%C5%9F%20Karyola%20(120x200%20cm)",
+    "image": "/images/products/karyolalar.webp",
     "images": [
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Geni%C5%9F%20Karyola%20(120x200%20cm)%201",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Geni%C5%9F%20Karyola%20(120x200%20cm)%202",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Geni%C5%9F%20Karyola%20(120x200%20cm)%203"
+      "/images/products/karyolalar.webp"
     ],
     "description": "Ormanlık Geniş Karyola (120x200 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1047,11 +953,9 @@
     "reviewCount": 142,
     "stock": 29,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Alt%20Karyola%20(90x190%20cm)",
+    "image": "/images/products/alt-karyolalar.webp",
     "images": [
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Alt%20Karyola%20(90x190%20cm)%201",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Alt%20Karyola%20(90x190%20cm)%202",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Alt%20Karyola%20(90x190%20cm)%203"
+      "/images/products/alt-karyolalar.webp"
     ],
     "description": "Ormanlık Alt Karyola (90x190 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1069,11 +973,9 @@
     "reviewCount": 222,
     "stock": 34,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Baza%20(90x190%20cm)",
+    "image": "/images/products/bazalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Baza%20(90x190%20cm)%201",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Baza%20(90x190%20cm)%202",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Baza%20(90x190%20cm)%203"
+      "/images/products/bazalar.jpg"
     ],
     "description": "Ormanlık Baza (90x190 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1091,11 +993,9 @@
     "reviewCount": 244,
     "stock": 14,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Geni%C5%9F%20Baza%20(120x200%20cm)",
+    "image": "/images/products/bazalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Geni%C5%9F%20Baza%20(120x200%20cm)%201",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Geni%C5%9F%20Baza%20(120x200%20cm)%202",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Geni%C5%9F%20Baza%20(120x200%20cm)%203"
+      "/images/products/bazalar.jpg"
     ],
     "description": "Ormanlık Geniş Baza (120x200 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1113,11 +1013,9 @@
     "reviewCount": 185,
     "stock": 39,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Dolap",
+    "image": "/images/products/dolaplar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Dolap%201",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Dolap%202",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Dolap%203"
+      "/images/products/dolaplar.jpg"
     ],
     "description": "Ormanlık Dolap için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1135,11 +1033,9 @@
     "reviewCount": 26,
     "stock": 37,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Ormanl%C4%B1k%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1",
+    "image": "/images/products/calisma-masalari.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1%201",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1%202",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1%203"
+      "/images/products/calisma-masalari.jpg"
     ],
     "description": "Ormanlık Çalışma Masası için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1157,11 +1053,9 @@
     "reviewCount": 134,
     "stock": 18,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Kitapl%C4%B1k",
+    "image": "/images/products/kitapliklar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Kitapl%C4%B1k%201",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Kitapl%C4%B1k%202",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Kitapl%C4%B1k%203"
+      "/images/products/kitapliklar.jpg"
     ],
     "description": "Ormanlık Kitaplık için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1179,11 +1073,9 @@
     "reviewCount": 172,
     "stock": 17,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Ormanl%C4%B1k%20%C5%9Eifonyer",
+    "image": "/images/products/sifonyerler.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20%C5%9Eifonyer%201",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20%C5%9Eifonyer%202",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20%C5%9Eifonyer%203"
+      "/images/products/sifonyerler.jpg"
     ],
     "description": "Ormanlık Şifonyer için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1201,11 +1093,9 @@
     "reviewCount": 225,
     "stock": 33,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Komodin",
+    "image": "/images/products/komodinler.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Komodin%201",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Komodin%202",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Komodin%203"
+      "/images/products/komodinler.jpg"
     ],
     "description": "Ormanlık Komodin için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1223,11 +1113,9 @@
     "reviewCount": 29,
     "stock": 12,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Nevresim%20Tak%C4%B1m%C4%B1",
+    "image": "/images/products/nevresim-takimlari.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Nevresim%20Tak%C4%B1m%C4%B1%201",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Nevresim%20Tak%C4%B1m%C4%B1%202",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Nevresim%20Tak%C4%B1m%C4%B1%203"
+      "/images/products/nevresim-takimlari.jpg"
     ],
     "description": "Ormanlık Nevresim Takımı için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1245,11 +1133,9 @@
     "reviewCount": 5,
     "stock": 28,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Yatak%20%C3%96rt%C3%BCs%C3%BC",
+    "image": "/images/products/yatak-ortuleri.png",
     "images": [
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Yatak%20%C3%96rt%C3%BCs%C3%BC%201",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Yatak%20%C3%96rt%C3%BCs%C3%BC%202",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Yatak%20%C3%96rt%C3%BCs%C3%BC%203"
+      "/images/products/yatak-ortuleri.png"
     ],
     "description": "Ormanlık Yatak Örtüsü için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1267,11 +1153,9 @@
     "reviewCount": 175,
     "stock": 7,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Ayd%C4%B1nlatma",
+    "image": "/images/products/aydinlatmalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Ayd%C4%B1nlatma%201",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Ayd%C4%B1nlatma%202",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Ayd%C4%B1nlatma%203"
+      "/images/products/aydinlatmalar.jpg"
     ],
     "description": "Ormanlık Aydınlatma için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1289,11 +1173,9 @@
     "reviewCount": 203,
     "stock": 24,
     "color": "Ceviz",
-    "image": "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Ayna",
+    "image": "/images/products/aynalar.png",
     "images": [
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Ayna%201",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Ayna%202",
-      "https://placehold.co/600x600?text=Ormanl%C4%B1k%20Ayna%203"
+      "/images/products/aynalar.png"
     ],
     "description": "Ormanlık Ayna için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1311,11 +1193,9 @@
     "reviewCount": 239,
     "stock": 22,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Roket%20Karyola%20(90x190%20cm)",
+    "image": "/images/products/karyolalar.webp",
     "images": [
-      "https://placehold.co/600x600?text=Roket%20Karyola%20(90x190%20cm)%201",
-      "https://placehold.co/600x600?text=Roket%20Karyola%20(90x190%20cm)%202",
-      "https://placehold.co/600x600?text=Roket%20Karyola%20(90x190%20cm)%203"
+      "/images/products/karyolalar.webp"
     ],
     "description": "Roket Karyola (90x190 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1333,11 +1213,9 @@
     "reviewCount": 184,
     "stock": 24,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Roket%20Geni%C5%9F%20Karyola%20(120x200%20cm)",
+    "image": "/images/products/karyolalar.webp",
     "images": [
-      "https://placehold.co/600x600?text=Roket%20Geni%C5%9F%20Karyola%20(120x200%20cm)%201",
-      "https://placehold.co/600x600?text=Roket%20Geni%C5%9F%20Karyola%20(120x200%20cm)%202",
-      "https://placehold.co/600x600?text=Roket%20Geni%C5%9F%20Karyola%20(120x200%20cm)%203"
+      "/images/products/karyolalar.webp"
     ],
     "description": "Roket Geniş Karyola (120x200 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1355,11 +1233,9 @@
     "reviewCount": 145,
     "stock": 10,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Roket%20Alt%20Karyola%20(90x190%20cm)",
+    "image": "/images/products/alt-karyolalar.webp",
     "images": [
-      "https://placehold.co/600x600?text=Roket%20Alt%20Karyola%20(90x190%20cm)%201",
-      "https://placehold.co/600x600?text=Roket%20Alt%20Karyola%20(90x190%20cm)%202",
-      "https://placehold.co/600x600?text=Roket%20Alt%20Karyola%20(90x190%20cm)%203"
+      "/images/products/alt-karyolalar.webp"
     ],
     "description": "Roket Alt Karyola (90x190 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1377,11 +1253,9 @@
     "reviewCount": 204,
     "stock": 9,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Roket%20Baza%20(90x190%20cm)",
+    "image": "/images/products/bazalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Roket%20Baza%20(90x190%20cm)%201",
-      "https://placehold.co/600x600?text=Roket%20Baza%20(90x190%20cm)%202",
-      "https://placehold.co/600x600?text=Roket%20Baza%20(90x190%20cm)%203"
+      "/images/products/bazalar.jpg"
     ],
     "description": "Roket Baza (90x190 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1399,11 +1273,9 @@
     "reviewCount": 198,
     "stock": 27,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Roket%20Geni%C5%9F%20Baza%20(120x200%20cm)",
+    "image": "/images/products/bazalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Roket%20Geni%C5%9F%20Baza%20(120x200%20cm)%201",
-      "https://placehold.co/600x600?text=Roket%20Geni%C5%9F%20Baza%20(120x200%20cm)%202",
-      "https://placehold.co/600x600?text=Roket%20Geni%C5%9F%20Baza%20(120x200%20cm)%203"
+      "/images/products/bazalar.jpg"
     ],
     "description": "Roket Geniş Baza (120x200 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1421,11 +1293,9 @@
     "reviewCount": 206,
     "stock": 17,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Roket%20Ranza",
+    "image": "/images/products/ranzalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Roket%20Ranza%201",
-      "https://placehold.co/600x600?text=Roket%20Ranza%202",
-      "https://placehold.co/600x600?text=Roket%20Ranza%203"
+      "/images/products/ranzalar.jpg"
     ],
     "description": "Roket Ranza için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1443,11 +1313,9 @@
     "reviewCount": 227,
     "stock": 35,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Roket%20Dolap",
+    "image": "/images/products/dolaplar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Roket%20Dolap%201",
-      "https://placehold.co/600x600?text=Roket%20Dolap%202",
-      "https://placehold.co/600x600?text=Roket%20Dolap%203"
+      "/images/products/dolaplar.jpg"
     ],
     "description": "Roket Dolap için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1465,11 +1333,9 @@
     "reviewCount": 31,
     "stock": 38,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Roket%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1",
+    "image": "/images/products/calisma-masalari.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Roket%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1%201",
-      "https://placehold.co/600x600?text=Roket%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1%202",
-      "https://placehold.co/600x600?text=Roket%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1%203"
+      "/images/products/calisma-masalari.jpg"
     ],
     "description": "Roket Çalışma Masası için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1487,11 +1353,9 @@
     "reviewCount": 236,
     "stock": 35,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Roket%20Kitapl%C4%B1k",
+    "image": "/images/products/kitapliklar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Roket%20Kitapl%C4%B1k%201",
-      "https://placehold.co/600x600?text=Roket%20Kitapl%C4%B1k%202",
-      "https://placehold.co/600x600?text=Roket%20Kitapl%C4%B1k%203"
+      "/images/products/kitapliklar.jpg"
     ],
     "description": "Roket Kitaplık için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1509,11 +1373,9 @@
     "reviewCount": 117,
     "stock": 22,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Roket%20%C5%9Eifonyer",
+    "image": "/images/products/sifonyerler.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Roket%20%C5%9Eifonyer%201",
-      "https://placehold.co/600x600?text=Roket%20%C5%9Eifonyer%202",
-      "https://placehold.co/600x600?text=Roket%20%C5%9Eifonyer%203"
+      "/images/products/sifonyerler.jpg"
     ],
     "description": "Roket Şifonyer için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1531,11 +1393,9 @@
     "reviewCount": 13,
     "stock": 1,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Roket%20Komodin",
+    "image": "/images/products/komodinler.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Roket%20Komodin%201",
-      "https://placehold.co/600x600?text=Roket%20Komodin%202",
-      "https://placehold.co/600x600?text=Roket%20Komodin%203"
+      "/images/products/komodinler.jpg"
     ],
     "description": "Roket Komodin için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1553,11 +1413,9 @@
     "reviewCount": 202,
     "stock": 29,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Roket%20Nevresim%20Tak%C4%B1m%C4%B1",
+    "image": "/images/products/nevresim-takimlari.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Roket%20Nevresim%20Tak%C4%B1m%C4%B1%201",
-      "https://placehold.co/600x600?text=Roket%20Nevresim%20Tak%C4%B1m%C4%B1%202",
-      "https://placehold.co/600x600?text=Roket%20Nevresim%20Tak%C4%B1m%C4%B1%203"
+      "/images/products/nevresim-takimlari.jpg"
     ],
     "description": "Roket Nevresim Takımı için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1575,11 +1433,9 @@
     "reviewCount": 153,
     "stock": 39,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Roket%20Yatak%20%C3%96rt%C3%BCs%C3%BC",
+    "image": "/images/products/yatak-ortuleri.png",
     "images": [
-      "https://placehold.co/600x600?text=Roket%20Yatak%20%C3%96rt%C3%BCs%C3%BC%201",
-      "https://placehold.co/600x600?text=Roket%20Yatak%20%C3%96rt%C3%BCs%C3%BC%202",
-      "https://placehold.co/600x600?text=Roket%20Yatak%20%C3%96rt%C3%BCs%C3%BC%203"
+      "/images/products/yatak-ortuleri.png"
     ],
     "description": "Roket Yatak Örtüsü için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1597,11 +1453,9 @@
     "reviewCount": 151,
     "stock": 32,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Roket%20Ayd%C4%B1nlatma",
+    "image": "/images/products/aydinlatmalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Roket%20Ayd%C4%B1nlatma%201",
-      "https://placehold.co/600x600?text=Roket%20Ayd%C4%B1nlatma%202",
-      "https://placehold.co/600x600?text=Roket%20Ayd%C4%B1nlatma%203"
+      "/images/products/aydinlatmalar.jpg"
     ],
     "description": "Roket Aydınlatma için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1619,11 +1473,9 @@
     "reviewCount": 108,
     "stock": 22,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Roket%20Ayna",
+    "image": "/images/products/aynalar.png",
     "images": [
-      "https://placehold.co/600x600?text=Roket%20Ayna%201",
-      "https://placehold.co/600x600?text=Roket%20Ayna%202",
-      "https://placehold.co/600x600?text=Roket%20Ayna%203"
+      "/images/products/aynalar.png"
     ],
     "description": "Roket Ayna için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1641,11 +1493,9 @@
     "reviewCount": 19,
     "stock": 14,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Safari%20Karyola%20(90x190%20cm)",
+    "image": "/images/products/karyolalar.webp",
     "images": [
-      "https://placehold.co/600x600?text=Safari%20Karyola%20(90x190%20cm)%201",
-      "https://placehold.co/600x600?text=Safari%20Karyola%20(90x190%20cm)%202",
-      "https://placehold.co/600x600?text=Safari%20Karyola%20(90x190%20cm)%203"
+      "/images/products/karyolalar.webp"
     ],
     "description": "Safari Karyola (90x190 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1663,11 +1513,9 @@
     "reviewCount": 13,
     "stock": 0,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Safari%20Geni%C5%9F%20Karyola%20(120x200%20cm)",
+    "image": "/images/products/karyolalar.webp",
     "images": [
-      "https://placehold.co/600x600?text=Safari%20Geni%C5%9F%20Karyola%20(120x200%20cm)%201",
-      "https://placehold.co/600x600?text=Safari%20Geni%C5%9F%20Karyola%20(120x200%20cm)%202",
-      "https://placehold.co/600x600?text=Safari%20Geni%C5%9F%20Karyola%20(120x200%20cm)%203"
+      "/images/products/karyolalar.webp"
     ],
     "description": "Safari Geniş Karyola (120x200 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1685,11 +1533,9 @@
     "reviewCount": 192,
     "stock": 13,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Safari%20Alt%20Karyola%20(90x190%20cm)",
+    "image": "/images/products/alt-karyolalar.webp",
     "images": [
-      "https://placehold.co/600x600?text=Safari%20Alt%20Karyola%20(90x190%20cm)%201",
-      "https://placehold.co/600x600?text=Safari%20Alt%20Karyola%20(90x190%20cm)%202",
-      "https://placehold.co/600x600?text=Safari%20Alt%20Karyola%20(90x190%20cm)%203"
+      "/images/products/alt-karyolalar.webp"
     ],
     "description": "Safari Alt Karyola (90x190 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1707,11 +1553,9 @@
     "reviewCount": 2,
     "stock": 40,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Safari%20Baza%20(90x190%20cm)",
+    "image": "/images/products/bazalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Safari%20Baza%20(90x190%20cm)%201",
-      "https://placehold.co/600x600?text=Safari%20Baza%20(90x190%20cm)%202",
-      "https://placehold.co/600x600?text=Safari%20Baza%20(90x190%20cm)%203"
+      "/images/products/bazalar.jpg"
     ],
     "description": "Safari Baza (90x190 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1729,11 +1573,9 @@
     "reviewCount": 8,
     "stock": 7,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Safari%20Geni%C5%9F%20Baza%20(120x200%20cm)",
+    "image": "/images/products/bazalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Safari%20Geni%C5%9F%20Baza%20(120x200%20cm)%201",
-      "https://placehold.co/600x600?text=Safari%20Geni%C5%9F%20Baza%20(120x200%20cm)%202",
-      "https://placehold.co/600x600?text=Safari%20Geni%C5%9F%20Baza%20(120x200%20cm)%203"
+      "/images/products/bazalar.jpg"
     ],
     "description": "Safari Geniş Baza (120x200 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1751,11 +1593,9 @@
     "reviewCount": 215,
     "stock": 33,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Safari%20Ranza",
+    "image": "/images/products/ranzalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Safari%20Ranza%201",
-      "https://placehold.co/600x600?text=Safari%20Ranza%202",
-      "https://placehold.co/600x600?text=Safari%20Ranza%203"
+      "/images/products/ranzalar.jpg"
     ],
     "description": "Safari Ranza için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1773,11 +1613,9 @@
     "reviewCount": 221,
     "stock": 35,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Safari%20Dolap",
+    "image": "/images/products/dolaplar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Safari%20Dolap%201",
-      "https://placehold.co/600x600?text=Safari%20Dolap%202",
-      "https://placehold.co/600x600?text=Safari%20Dolap%203"
+      "/images/products/dolaplar.jpg"
     ],
     "description": "Safari Dolap için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1795,11 +1633,9 @@
     "reviewCount": 204,
     "stock": 31,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Safari%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1",
+    "image": "/images/products/calisma-masalari.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Safari%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1%201",
-      "https://placehold.co/600x600?text=Safari%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1%202",
-      "https://placehold.co/600x600?text=Safari%20%C3%87al%C4%B1%C5%9Fma%20Masas%C4%B1%203"
+      "/images/products/calisma-masalari.jpg"
     ],
     "description": "Safari Çalışma Masası için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1817,11 +1653,9 @@
     "reviewCount": 178,
     "stock": 13,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Safari%20Kitapl%C4%B1k",
+    "image": "/images/products/kitapliklar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Safari%20Kitapl%C4%B1k%201",
-      "https://placehold.co/600x600?text=Safari%20Kitapl%C4%B1k%202",
-      "https://placehold.co/600x600?text=Safari%20Kitapl%C4%B1k%203"
+      "/images/products/kitapliklar.jpg"
     ],
     "description": "Safari Kitaplık için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1839,11 +1673,9 @@
     "reviewCount": 204,
     "stock": 19,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Safari%20%C5%9Eifonyer",
+    "image": "/images/products/sifonyerler.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Safari%20%C5%9Eifonyer%201",
-      "https://placehold.co/600x600?text=Safari%20%C5%9Eifonyer%202",
-      "https://placehold.co/600x600?text=Safari%20%C5%9Eifonyer%203"
+      "/images/products/sifonyerler.jpg"
     ],
     "description": "Safari Şifonyer için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1861,11 +1693,9 @@
     "reviewCount": 58,
     "stock": 8,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Safari%20Komodin",
+    "image": "/images/products/komodinler.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Safari%20Komodin%201",
-      "https://placehold.co/600x600?text=Safari%20Komodin%202",
-      "https://placehold.co/600x600?text=Safari%20Komodin%203"
+      "/images/products/komodinler.jpg"
     ],
     "description": "Safari Komodin için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1883,11 +1713,9 @@
     "reviewCount": 214,
     "stock": 35,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Safari%20Nevresim%20Tak%C4%B1m%C4%B1",
+    "image": "/images/products/nevresim-takimlari.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Safari%20Nevresim%20Tak%C4%B1m%C4%B1%201",
-      "https://placehold.co/600x600?text=Safari%20Nevresim%20Tak%C4%B1m%C4%B1%202",
-      "https://placehold.co/600x600?text=Safari%20Nevresim%20Tak%C4%B1m%C4%B1%203"
+      "/images/products/nevresim-takimlari.jpg"
     ],
     "description": "Safari Nevresim Takımı için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1905,11 +1733,9 @@
     "reviewCount": 96,
     "stock": 22,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Safari%20Yatak%20%C3%96rt%C3%BCs%C3%BC",
+    "image": "/images/products/yatak-ortuleri.png",
     "images": [
-      "https://placehold.co/600x600?text=Safari%20Yatak%20%C3%96rt%C3%BCs%C3%BC%201",
-      "https://placehold.co/600x600?text=Safari%20Yatak%20%C3%96rt%C3%BCs%C3%BC%202",
-      "https://placehold.co/600x600?text=Safari%20Yatak%20%C3%96rt%C3%BCs%C3%BC%203"
+      "/images/products/yatak-ortuleri.png"
     ],
     "description": "Safari Yatak Örtüsü için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1927,11 +1753,9 @@
     "reviewCount": 61,
     "stock": 28,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Safari%20Ayd%C4%B1nlatma",
+    "image": "/images/products/aydinlatmalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Safari%20Ayd%C4%B1nlatma%201",
-      "https://placehold.co/600x600?text=Safari%20Ayd%C4%B1nlatma%202",
-      "https://placehold.co/600x600?text=Safari%20Ayd%C4%B1nlatma%203"
+      "/images/products/aydinlatmalar.jpg"
     ],
     "description": "Safari Aydınlatma için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1949,11 +1773,9 @@
     "reviewCount": 138,
     "stock": 38,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Safari%20Ayna",
+    "image": "/images/products/aynalar.png",
     "images": [
-      "https://placehold.co/600x600?text=Safari%20Ayna%201",
-      "https://placehold.co/600x600?text=Safari%20Ayna%202",
-      "https://placehold.co/600x600?text=Safari%20Ayna%203"
+      "/images/products/aynalar.png"
     ],
     "description": "Safari Ayna için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1971,11 +1793,9 @@
     "reviewCount": 159,
     "stock": 23,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Papatya%20Baby%20Bebek%20Karyolas%C4%B1%20(60x120%20cm)",
+    "image": "/images/products/bebek-karyolalari.webp",
     "images": [
-      "https://placehold.co/600x600?text=Papatya%20Baby%20Bebek%20Karyolas%C4%B1%20(60x120%20cm)%201",
-      "https://placehold.co/600x600?text=Papatya%20Baby%20Bebek%20Karyolas%C4%B1%20(60x120%20cm)%202",
-      "https://placehold.co/600x600?text=Papatya%20Baby%20Bebek%20Karyolas%C4%B1%20(60x120%20cm)%203"
+      "/images/products/bebek-karyolalari.webp"
     ],
     "description": "Papatya Baby Bebek Karyolası (60x120 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -1993,11 +1813,9 @@
     "reviewCount": 159,
     "stock": 35,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Papatya%20Baby%20Dolap",
+    "image": "/images/products/dolaplar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Papatya%20Baby%20Dolap%201",
-      "https://placehold.co/600x600?text=Papatya%20Baby%20Dolap%202",
-      "https://placehold.co/600x600?text=Papatya%20Baby%20Dolap%203"
+      "/images/products/dolaplar.jpg"
     ],
     "description": "Papatya Baby Dolap için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -2015,11 +1833,9 @@
     "reviewCount": 31,
     "stock": 6,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Papatya%20Baby%20Kitapl%C4%B1k",
+    "image": "/images/products/kitapliklar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Papatya%20Baby%20Kitapl%C4%B1k%201",
-      "https://placehold.co/600x600?text=Papatya%20Baby%20Kitapl%C4%B1k%202",
-      "https://placehold.co/600x600?text=Papatya%20Baby%20Kitapl%C4%B1k%203"
+      "/images/products/kitapliklar.jpg"
     ],
     "description": "Papatya Baby Kitaplık için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -2037,11 +1853,9 @@
     "reviewCount": 159,
     "stock": 16,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Papatya%20Baby%20%C5%9Eifonyer",
+    "image": "/images/products/sifonyerler.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Papatya%20Baby%20%C5%9Eifonyer%201",
-      "https://placehold.co/600x600?text=Papatya%20Baby%20%C5%9Eifonyer%202",
-      "https://placehold.co/600x600?text=Papatya%20Baby%20%C5%9Eifonyer%203"
+      "/images/products/sifonyerler.jpg"
     ],
     "description": "Papatya Baby Şifonyer için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -2059,11 +1873,9 @@
     "reviewCount": 76,
     "stock": 4,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Papatya%20Baby%20Komodin",
+    "image": "/images/products/komodinler.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Papatya%20Baby%20Komodin%201",
-      "https://placehold.co/600x600?text=Papatya%20Baby%20Komodin%202",
-      "https://placehold.co/600x600?text=Papatya%20Baby%20Komodin%203"
+      "/images/products/komodinler.jpg"
     ],
     "description": "Papatya Baby Komodin için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -2081,11 +1893,9 @@
     "reviewCount": 145,
     "stock": 30,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Papatya%20Baby%20Nevresim%20Tak%C4%B1m%C4%B1",
+    "image": "/images/products/nevresim-takimlari.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Papatya%20Baby%20Nevresim%20Tak%C4%B1m%C4%B1%201",
-      "https://placehold.co/600x600?text=Papatya%20Baby%20Nevresim%20Tak%C4%B1m%C4%B1%202",
-      "https://placehold.co/600x600?text=Papatya%20Baby%20Nevresim%20Tak%C4%B1m%C4%B1%203"
+      "/images/products/nevresim-takimlari.jpg"
     ],
     "description": "Papatya Baby Nevresim Takımı için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -2103,11 +1913,9 @@
     "reviewCount": 30,
     "stock": 25,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Papatya%20Baby%20Ayd%C4%B1nlatma",
+    "image": "/images/products/aydinlatmalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Papatya%20Baby%20Ayd%C4%B1nlatma%201",
-      "https://placehold.co/600x600?text=Papatya%20Baby%20Ayd%C4%B1nlatma%202",
-      "https://placehold.co/600x600?text=Papatya%20Baby%20Ayd%C4%B1nlatma%203"
+      "/images/products/aydinlatmalar.jpg"
     ],
     "description": "Papatya Baby Aydınlatma için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -2125,11 +1933,9 @@
     "reviewCount": 242,
     "stock": 11,
     "color": "Beyaz",
-    "image": "https://placehold.co/600x600?text=Papatya%20Baby%20Ayna",
+    "image": "/images/products/aynalar.png",
     "images": [
-      "https://placehold.co/600x600?text=Papatya%20Baby%20Ayna%201",
-      "https://placehold.co/600x600?text=Papatya%20Baby%20Ayna%202",
-      "https://placehold.co/600x600?text=Papatya%20Baby%20Ayna%203"
+      "/images/products/aynalar.png"
     ],
     "description": "Papatya Baby Ayna için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -2147,11 +1953,9 @@
     "reviewCount": 214,
     "stock": 36,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Ceylan%20Baby%20Bebek%20Karyolas%C4%B1%20(60x120%20cm)",
+    "image": "/images/products/bebek-karyolalari.webp",
     "images": [
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20Bebek%20Karyolas%C4%B1%20(60x120%20cm)%201",
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20Bebek%20Karyolas%C4%B1%20(60x120%20cm)%202",
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20Bebek%20Karyolas%C4%B1%20(60x120%20cm)%203"
+      "/images/products/bebek-karyolalari.webp"
     ],
     "description": "Ceylan Baby Bebek Karyolası (60x120 cm) için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -2169,11 +1973,9 @@
     "reviewCount": 194,
     "stock": 7,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Ceylan%20Baby%20Dolap",
+    "image": "/images/products/dolaplar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20Dolap%201",
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20Dolap%202",
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20Dolap%203"
+      "/images/products/dolaplar.jpg"
     ],
     "description": "Ceylan Baby Dolap için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -2191,11 +1993,9 @@
     "reviewCount": 238,
     "stock": 12,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Ceylan%20Baby%20Kitapl%C4%B1k",
+    "image": "/images/products/kitapliklar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20Kitapl%C4%B1k%201",
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20Kitapl%C4%B1k%202",
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20Kitapl%C4%B1k%203"
+      "/images/products/kitapliklar.jpg"
     ],
     "description": "Ceylan Baby Kitaplık için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -2213,11 +2013,9 @@
     "reviewCount": 154,
     "stock": 28,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Ceylan%20Baby%20%C5%9Eifonyer",
+    "image": "/images/products/sifonyerler.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20%C5%9Eifonyer%201",
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20%C5%9Eifonyer%202",
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20%C5%9Eifonyer%203"
+      "/images/products/sifonyerler.jpg"
     ],
     "description": "Ceylan Baby Şifonyer için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -2235,11 +2033,9 @@
     "reviewCount": 212,
     "stock": 27,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Ceylan%20Baby%20Komodin",
+    "image": "/images/products/komodinler.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20Komodin%201",
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20Komodin%202",
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20Komodin%203"
+      "/images/products/komodinler.jpg"
     ],
     "description": "Ceylan Baby Komodin için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -2257,11 +2053,9 @@
     "reviewCount": 110,
     "stock": 0,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Ceylan%20Baby%20Nevresim%20Tak%C4%B1m%C4%B1",
+    "image": "/images/products/nevresim-takimlari.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20Nevresim%20Tak%C4%B1m%C4%B1%201",
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20Nevresim%20Tak%C4%B1m%C4%B1%202",
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20Nevresim%20Tak%C4%B1m%C4%B1%203"
+      "/images/products/nevresim-takimlari.jpg"
     ],
     "description": "Ceylan Baby Nevresim Takımı için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -2279,11 +2073,9 @@
     "reviewCount": 77,
     "stock": 30,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Ceylan%20Baby%20Ayd%C4%B1nlatma",
+    "image": "/images/products/aydinlatmalar.jpg",
     "images": [
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20Ayd%C4%B1nlatma%201",
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20Ayd%C4%B1nlatma%202",
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20Ayd%C4%B1nlatma%203"
+      "/images/products/aydinlatmalar.jpg"
     ],
     "description": "Ceylan Baby Aydınlatma için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   },
@@ -2301,11 +2093,9 @@
     "reviewCount": 60,
     "stock": 18,
     "color": "Krem",
-    "image": "https://placehold.co/600x600?text=Ceylan%20Baby%20Ayna",
+    "image": "/images/products/aynalar.png",
     "images": [
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20Ayna%201",
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20Ayna%202",
-      "https://placehold.co/600x600?text=Ceylan%20Baby%20Ayna%203"
+      "/images/products/aynalar.png"
     ],
     "description": "Ceylan Baby Ayna için örnek ürün açıklamasıdır. Bu veri eğitim amaçlı üretilmiştir."
   }
