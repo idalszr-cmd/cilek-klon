@@ -1,0 +1,53 @@
+rules_version = '2';
+
+// Kullanıcı yalnızca kendi verisine erişir. Katalog verisi Firestore'da değil, Express API'sindedir.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    // Belge kimliği kullanıcı uid'sidir
+    match /users/{uid} {
+      allow read, write: if isOwner(uid);
+    }
+
+    match /carts/{uid} {
+      allow read, write: if isOwner(uid);
+    }
+
+    match /favorites/{uid} {
+      allow read, write: if isOwner(uid);
+    }
+
+    // Belge içinde userId alanı vardır
+    match /addresses/{id} {
+      allow create: if signedIn() && request.resource.data.userId == request.auth.uid;
+      allow read, update, delete: if signedIn() && resource.data.userId == request.auth.uid;
+    }
+
+    // Siparişler oluşturulur ve okunur; istemci değiştiremez ve silemez
+    match /orders/{id} {
+      allow create: if signedIn()
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.status == 'received';
+      allow read: if signedIn() && resource.data.userId == request.auth.uid;
+      allow update, delete: if false;
+    }
+
+    // Yorumları herkes okuyabilir, yalnızca sahibi yazar ve siler
+    match /reviews/{id} {
+      allow read: if true;
+      allow create: if signedIn()
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.rating >= 1
+        && request.resource.data.rating <= 5;
+      allow update, delete: if signedIn() && resource.data.userId == request.auth.uid;
+    }
+  }
+}
