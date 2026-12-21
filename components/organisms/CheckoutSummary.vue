@@ -1,7 +1,13 @@
 <script setup lang="ts">
+interface Props {
+  shippingFee?: number
+}
+
+const props = defineProps<Props>()
+
 const cart = useCartStore()
 
-const shipping = computed(() => shippingFor(cart.total))
+const shipping = computed(() => props.shippingFee ?? shippingFor(cart.total))
 const grandTotal = computed(() => cart.total + shipping.value)
 const missing = computed(() => Math.max(0, FREE_SHIPPING_THRESHOLD - cart.total))
 </script>
@@ -19,7 +25,7 @@ const missing = computed(() => Math.max(0, FREE_SHIPPING_THRESHOLD - cart.total)
       <span v-if="shipping === 0">Ücretsiz</span>
       <BasePrice v-else :value="shipping" />
     </div>
-    <p v-if="missing > 0 && cart.total > 0" class="summary__hint">
+    <p v-if="shippingFee === undefined && missing > 0 && cart.total > 0" class="summary__hint">
       {{ missing }} TL daha ekleyin, kargo ücretsiz olsun.
     </p>
 
