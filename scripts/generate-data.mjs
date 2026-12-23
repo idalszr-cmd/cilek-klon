@@ -57,10 +57,10 @@ const campaigns = [
 ]
 
 const banners = [
-  { id: 1, title: 'Yılsonu İndirimi', image: 'https://placehold.co/1200x500?text=Yilsonu+Indirimi', link: '/kampanya/yilsonu-indirimi' },
-  { id: 2, title: 'Hediye Yatak Fırsatı', image: 'https://placehold.co/1200x500?text=Hediye+Yatak', link: '/kampanya/hediye-yatak-firsati' },
-  { id: 3, title: 'Bebek Odası Koleksiyonları', image: 'https://placehold.co/1200x500?text=Bebek+Odalari', link: '/kategori/bebek-karyolalari' },
-  { id: 4, title: 'Aksesuarlar', image: 'https://placehold.co/1200x500?text=Aksesuarlar', link: '/kategori/aydinlatmalar' },
+  { id: 1, title: 'Yılsonu İndirimi', image: '/images/products/karyolalar.webp', link: '/kampanya/yilsonu-indirimi' },
+  { id: 2, title: 'Hediye Yatak Fırsatı', image: '/images/products/bazalar.jpg', link: '/kampanya/hediye-yatak-firsati' },
+  { id: 3, title: 'Bebek Odası Koleksiyonları', image: '/images/products/bebek-karyolalari.webp', link: '/kategori/bebek-karyolalari' },
+  { id: 4, title: 'Aksesuarlar', image: '/images/products/aydinlatmalar.jpg', link: '/kategori/aydinlatmalar' },
 ]
 
 const products = []
