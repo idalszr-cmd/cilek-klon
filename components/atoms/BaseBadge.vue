@@ -13,6 +13,7 @@ withDefaults(defineProps<Props>(), { variant: 'primary' })
 <style scoped>
 .badge {
   display: inline-block;
+  justify-self: start;
   padding: 2px 8px;
   border-radius: 999px;
   font-size: 12px;

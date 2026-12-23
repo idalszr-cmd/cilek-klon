@@ -122,7 +122,7 @@ const onSearch = (q: string) => {
 .header { position: sticky; top: 0; z-index: 50; background: var(--color-primary); color: #fff; }
 .header__bar { max-width: 1400px; margin: 0 auto; display: flex; align-items: stretch; gap: 24px; padding: 0 20px; min-height: 72px; }
 .header__logo, .header__icons { align-self: center; }
-.header__logo { display: flex; align-items: center; gap: 8px; font-size: 20px; font-weight: 700; letter-spacing: 0.06em; }
+.header__logo { white-space: nowrap; display: flex; align-items: center; gap: 8px; font-size: 20px; font-weight: 700; letter-spacing: 0.06em; }
 .header__logo svg { width: 44px; height: 44px; }
 .header__icons { margin-left: auto; display: flex; align-items: center; gap: 20px; }
 .header__btn { position: relative; display: flex; border: none; background: transparent; color: #fff; cursor: pointer; padding: 0; }
@@ -164,6 +164,20 @@ const onSearch = (q: string) => {
   .nav { display: flex; }
   .header__icons { margin-left: 0; }
   .header__hamburger { display: none; }
+}
+
+/* Dar masaüstünde menü sığsın diye aralıklar küçülür */
+@media (min-width: 992px) and (max-width: 1399px) {
+  .header__bar { gap: 12px; }
+  .header__icons { gap: 16px; }
+  .nav { gap: 0; }
+  .nav__link { padding: 0 clamp(5px, 0.9vw, 12px); font-size: clamp(14px, 1.25vw, 16px); letter-spacing: 0.02em; }
+}
+
+@media (min-width: 992px) and (max-width: 1099px) {
+  .header__logo { font-size: 16px; }
+  .header__logo svg { width: 32px; height: 32px; }
+  .nav__link { padding: 0 5px; gap: 4px; font-size: 13px; }
 }
 
 @media (max-width: 991px) {

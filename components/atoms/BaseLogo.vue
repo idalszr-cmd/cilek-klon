@@ -18,5 +18,5 @@ withDefaults(defineProps<Props>(), { size: 40 })
 
 <style scoped>
 .logo { display: inline-flex; align-items: center; gap: 8px; color: #fff; }
-.logo__text { font-size: 20px; font-weight: 700; letter-spacing: 0.06em; }
+.logo__text { font-size: 20px; font-weight: 700; letter-spacing: 0.06em; white-space: nowrap; }
 </style>
