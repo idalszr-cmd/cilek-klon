@@ -30,12 +30,14 @@ useSeoMeta({
   ogImage: item.image,
 })
 
-const baseName = item.name.replace(new RegExp(` ${item.color}$`), '')
+// Ürün adındaki ölçüyü ayırır: "Lavanta Karyola (90x190 cm)" -> "90x190 cm"
+const sizeOf = (name: string): string => name.match(/\((.+)\)$/)?.[1] ?? ''
 
+// Aynı koleksiyon ve kategorideki farklı ölçüler ürünün varyantlarıdır
 const { data: variants } = await useAsyncData(`variants-${id}`, async () => {
-  if (!category) return []
+  if (!category || !sizeOf(item.name)) return []
   const res = await catalog.fetchProducts({ category: category.slug, limit: 48 })
-  return res.data.filter((p) => p.name.replace(new RegExp(` ${p.color}$`), '') === baseName)
+  return res.data.filter((p) => p.brandId === item.brandId && sizeOf(p.name) !== '')
 })
 
 const { data: related } = await useAsyncData(`related-${id}`, () => catalog.fetchRelated(id).catch(() => []))
@@ -63,14 +65,14 @@ const quantity = ref(1)
         <p>{{ item.description }}</p>
 
         <div v-if="(variants ?? []).length > 1" class="detail__variants">
-          <span>Renk:</span>
+          <span>Ölçü:</span>
           <NuxtLink
             v-for="v in variants"
             :key="v.id"
             :to="`/urun/${v.id}`"
             :class="['detail__variant', { 'detail__variant--active': v.id === item.id }]"
           >
-            {{ v.color }}
+            {{ sizeOf(v.name) }}
           </NuxtLink>
         </div>
 
