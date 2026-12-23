@@ -25,6 +25,7 @@ npm run api              # terminal 1: katalog API'si (http://localhost:3001)
 npm run dev              # terminal 2: site (http://localhost:3000)
 ```
 
+`.env` doldurulmadan da site açılır ve katalog çalışır; kayıt, giriş ve sipariş için Firebase değerleri gerekir.
 `.env` dosyası git'e girmez. Firebase değerleri yalnızca `.env` içinde durur.
 Örnek veriyi yeniden üretmek için `npm run seed`, kullanım haritası için `npm run harita` (`docs/KULLANIM-HARITASI.md`).
 Firestore kuralları `firestore.rules` dosyasındadır; Firebase konsolundaki Rules sekmesine yapıştırılıp yayımlanmalıdır.
@@ -72,8 +73,7 @@ types/  utils/  scripts/  docs/        tipler, yardımcılar, veri betikleri, ku
 
 ## Bilinen eksikler
 
-- `npm run build` ve `npm run generate` bu ortamda çalıştırılamadı, teslimden önce çalıştırılmalı.
 - Hero görseli içerik genişliğinde, tam genişlik değil; şeffaf header uygulanmadı.
 - İletişim formu mesajı göndermez (demo).
 - Hukuki metinler örnektir.
-- Gerçek Firebase bağlantısıyla uçtan uca deneme geliştirici tarafından yapılmalıdır.
+- Misafir sepeti ve favorileri yalnızca bellekte tutulur, sayfa yenilenince silinir. Giriş yapılınca Firestore'da saklanır.
