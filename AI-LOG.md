@@ -146,3 +146,8 @@ Araç: Claude (sohbet)
 - **İstem:** Gereksinim listesindeki hızlı ürün önizleme modalını ve mobil filtre panelini ekle.
 - **Değerlendirme:** Önizleme için `ui` store'una `quickViewProduct` ve `openQuickView` eklendi, modal `Teleport` ile gövdeye çiziliyor ve Esc ile kapanıyor. Filtre çekmecesi masaüstündeki `FilterSidebar` bileşenini yeniden kullanıyor, böylece iki yerde ayrı filtre kodu yok. Dokunmatik cihazlarda "Hızlı Bak" düğmesi gizli, çünkü üzerine gelme (hover) yok.
 - **Elle yapılan:** Telefon genişliğinde filtre çekmecesini ve önizleme modalını deneyeceğim.
+
+## Kayıt 30 - Temiz kurulum testi ve son düzeltmeler
+- **İstem:** Projeyi hocanın belgesiyle karşılaştır, hata varsa düzelt.
+- **Değerlendirme:** Depo sıfırdan indirilip `.env` olmadan çalıştırıldığında Firebase eklentisi `auth/invalid-api-key` hatasıyla çöküyor ve sunucuda çizilen sayfa tarayıcıda kayboluyordu; eklenti artık eksik ayarda da siteyi açıyor. Üründe varyant kodu vardı ama veride varyantlı ürün olmadığı için hiç görünmüyordu; aynı koleksiyondaki farklı ölçüler varyant yapıldı. Logo ve stok etiketi görünümü düzeltildi. 22 adres masaüstü, tablet ve mobil genişlikte tarayıcı testiyle açıldı, hidrasyon uyarısı ve yatay taşma kalmadı.
+- **Araç kullanımı:** Kayıt 25-30 arasında araç dosyaları doğrudan projeye yazdı ve testleri kendisi çalıştırdı.

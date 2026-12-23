@@ -4,103 +4,146 @@
 
 ## Atomlar
 
-- **BaseBadge** → sayfa: urun/[id]
-- **BaseButton** → molecule: CartItem, CartRow, Pagination, SearchBar, ToastItem · organism: FilterSidebar, MiniCart, ReviewSection · sayfa: kategori/[slug], koleksiyon/[slug], sepet, urun/[id]
-- **BaseCheckbox** → molecule: CartRow, FilterGroup
-- **BaseDivider** → organism: CheckoutSummary, ReviewSection · sayfa: sepet, urun/[id]
-- **BaseIcon** → molecule: CartItem, SearchBar, ToastItem · organism: AppHeader, MiniCart, MobileMenu
-- **BaseImage** → molecule: CartItem, CartRow, CategoryTile, ProductGallery · organism: ProductCard
-- **BaseInput** → molecule: SearchBar · organism: FilterSidebar
-- **BasePrice** → molecule: CartItem, CartRow, ProductPrice · organism: CheckoutSummary, MiniCart
-- **BaseRating** → organism: ReviewSection · sayfa: urun/[id]
-- **BaseSelect** → molecule: SortSelect · organism: FilterSidebar, ReviewSection
-- **BaseSkeleton** → sayfa: kategori/[slug], koleksiyon/[slug]
-- **BaseSpinner** → molecule: CartRow · organism: ReviewSection · sayfa: sepet
-- **BaseTag** → — henüz kullanılmıyor —
-- **BaseTextarea** → molecule: CartRow · organism: ReviewSection
-- **DiscountBadge** → molecule: ProductGallery · organism: ProductCard
+- **BaseBadge** → molecule: AddressCard · organism: OrderDetail · sayfa: hesap/siparisler/index, urun/[id]
+- **BaseButton** → molecule: AddressCard, CartItem, CartRow, Pagination, QuantitySelector, SearchBar, ToastItem · organism: AddressForm, FilterSidebar, LoginForm, MiniCart, QuickViewModal, RegisterForm, ResetPasswordForm, ReviewSection · sayfa: arama, favoriler, hesap/adresler, hesap/index, hesap/siparisler/[id], hesap/siparisler/index, hesap/yorumlar, iletisim, kampanya/[slug], kategori/[slug], koleksiyon/[slug], odeme, sepet, siparis/[id], urun/[id]
+- **BaseCheckbox** → molecule: FilterGroup · sayfa: sepet
+- **BaseDivider** → organism: CheckoutSummary, ReviewSection · sayfa: urun/[id]
+- **BaseIcon** → molecule: AccordionItem, CartItem, SearchBar, ToastItem · organism: AddressModal, AppHeader, AuthModal, FilterDrawer, MiniCart, MobileMenu, QuickViewModal
+- **BaseImage** → molecule: CartItem, CartRow, CategoryTile, ProductGallery · organism: OrderDetail, ProductCard, QuickViewModal
+- **BaseInput** → molecule: SearchBar · organism: AddressForm, FilterSidebar, LoginForm, RegisterForm, ResetPasswordForm · sayfa: hesap/index, iletisim
+- **BaseLogo** → layout: auth, checkout
+- **BasePrice** → molecule: CartItem, CartRow, OptionCard, ProductPrice · organism: CheckoutSummary, MiniCart, OrderDetail · sayfa: hesap/siparisler/index, sepet
+- **BaseRating** → organism: ReviewSection · sayfa: hesap/yorumlar, urun/[id]
+- **BaseSelect** → molecule: SortSelect · organism: FilterSidebar, ReviewSection · sayfa: magaza
+- **BaseSkeleton** → sayfa: arama, kampanya/[slug], kategori/[slug], koleksiyon/[slug]
+- **BaseSpinner** → organism: ReviewSection · sayfa: favoriler, hesap/adresler, hesap/siparisler/[id], hesap/siparisler/index, hesap/yorumlar, odeme, sepet, siparis/[id]
+- **BaseTag** → sayfa: arama
+- **BaseTextarea** → organism: AddressForm, ReviewSection · sayfa: iletisim, sepet
+- **DiscountBadge** → molecule: ProductGallery · organism: ProductCard · sayfa: index, kampanya/[slug]
 
 ## Molecule bileşenleri
 
-- **Breadcrumb** → sayfa: kategori/[slug], koleksiyon/[slug], sepet, urun/[id]
-- **CartItem** → organism: MiniCart · sayfa: sepet
-- **CartRow** → — henüz kullanılmıyor —
-- **CategoryTile** → — henüz kullanılmıyor —
+- **AccordionItem** → sayfa: sss
+- **AddressCard** → sayfa: hesap/adresler, odeme
+- **Breadcrumb** → sayfa: arama, favoriler, gizlilik-politikasi, hakkimizda, hesap/siparisler/[id], iade-ve-degisim, iletisim, kampanya/[slug], kategori/[slug], koleksiyon/[slug], kullanim-kosullari, magaza, sss, urun/[id]
+- **CartItem** → organism: MiniCart
+- **CartRow** → sayfa: sepet
+- **CategoryTile** → sayfa: index
 - **FilterGroup** → — henüz kullanılmıyor —
-- **FormField** → organism: FilterSidebar, ReviewSection
-- **Pagination** → sayfa: kategori/[slug], koleksiyon/[slug]
+- **FormField** → organism: AddressForm, FilterSidebar, LoginForm, RegisterForm, ResetPasswordForm, ReviewSection · sayfa: hesap/index, iletisim, magaza
+- **InfoBlock** → sayfa: gizlilik-politikasi, hakkimizda, iade-ve-degisim, kullanim-kosullari
+- **OptionCard** → sayfa: odeme
+- **Pagination** → sayfa: arama, kampanya/[slug], kategori/[slug], koleksiyon/[slug]
 - **ProductGallery** → sayfa: urun/[id]
-- **ProductPrice** → organism: ProductCard · sayfa: urun/[id]
+- **ProductPrice** → organism: ProductCard, QuickViewModal · sayfa: urun/[id]
 - **QuantitySelector** → molecule: CartItem, CartRow · sayfa: urun/[id]
-- **SearchBar** → organism: AppHeader
-- **SortSelect** → sayfa: kategori/[slug], koleksiyon/[slug]
-- **StepIndicator** → — henüz kullanılmıyor —
+- **SearchBar** → organism: AppHeader · sayfa: arama
+- **SortSelect** → sayfa: arama, kampanya/[slug], kategori/[slug], koleksiyon/[slug]
+- **StepIndicator** → sayfa: odeme
 - **ToastItem** → organism: ToastContainer
 
 ## Organism bileşenleri
 
-- **AppFooter** → layout: default
-- **AppHeader** → layout: default
-- **CheckoutSummary** → sayfa: sepet
-- **FilterSidebar** → sayfa: kategori/[slug]
-- **MiniCart** → layout: default
-- **MobileMenu** → layout: default
-- **ProductCard** → sayfa: index, kategori/[slug], koleksiyon/[slug], urun/[id]
+- **AccountSidebar** → layout: account
+- **AddressForm** → organism: AddressModal · sayfa: odeme
+- **AddressModal** → sayfa: hesap/adresler, odeme
+- **AppFooter** → layout: account, default
+- **AppHeader** → layout: account, default
+- **AuthModal** → layout: default
+- **CheckoutSummary** → sayfa: odeme
+- **FilterDrawer** → sayfa: kategori/[slug]
+- **FilterSidebar** → organism: FilterDrawer · sayfa: kategori/[slug]
+- **HeroCarousel** → sayfa: index
+- **LoginForm** → organism: AuthModal · sayfa: giris
+- **MiniCart** → layout: account, default
+- **MobileMenu** → layout: account, default
+- **OrderDetail** → sayfa: hesap/siparisler/[id], siparis/[id]
+- **ProductCard** → sayfa: arama, favoriler, index, kampanya/[slug], kategori/[slug], koleksiyon/[slug], urun/[id]
+- **QuickViewModal** → layout: default
+- **RegisterForm** → sayfa: kayit
+- **ResetPasswordForm** → sayfa: sifremi-unuttum
 - **ReviewSection** → sayfa: urun/[id]
-- **ToastContainer** → layout: default
+- **ToastContainer** → layout: account, auth, checkout, default
+- **TrustBar** → sayfa: index
 
 ## Pinia store'ları
 
-- **useAuthStore** (auth.ts) → organism: AppHeader, ReviewSection · store: cart, favorites · composable: useAuth, useReviews · middleware: auth, guest · eklenti: init-auth.client, sync-user-data.client · yardımcı: waitForAuth
-- **useCartStore** (cart.ts) → organism: AppHeader, CheckoutSummary · composable: useCart · middleware: cart-not-empty · eklenti: sync-user-data.client
-- **useCatalogStore** (catalog.ts) → organism: AppHeader, FilterSidebar, MobileMenu · sayfa: kategori/[slug], koleksiyon/[slug], urun/[id] · composable: useProducts
-- **useFavoritesStore** (favorites.ts) → organism: ProductCard · sayfa: urun/[id] · eklenti: sync-user-data.client
-- **useUiStore** (ui.ts) → organism: AppHeader, MiniCart, MobileMenu, ToastContainer · composable: useToast
+- **useAddressesStore** (addresses.ts) → organism: AddressForm · sayfa: hesap/adresler, odeme · eklenti: sync-user-data.client
+- **useAuthStore** (auth.ts) → organism: AccountSidebar, AppHeader, ReviewSection · sayfa: sepet · store: addresses, cart, favorites, orders · composable: useAuth, useMyReviews, useReviews · middleware: auth, guest · eklenti: init-auth.client, sync-user-data.client · yardımcı: waitForAuth
+- **useCartStore** (cart.ts) → organism: AppHeader, CheckoutSummary · sayfa: odeme · composable: useCart · middleware: cart-not-empty · eklenti: sync-user-data.client
+- **useCatalogStore** (catalog.ts) → organism: AppHeader, FilterSidebar, MobileMenu · sayfa: arama, favoriler, index, kampanya/[slug], kategori/[slug], koleksiyon/[slug], urun/[id] · composable: useMyReviews, useProducts
+- **useFavoritesStore** (favorites.ts) → organism: ProductCard · sayfa: favoriler, urun/[id] · eklenti: sync-user-data.client
+- **useOrdersStore** (orders.ts) → sayfa: hesap/siparisler/[id], hesap/siparisler/index, odeme, siparis/[id] · eklenti: sync-user-data.client
+- **useUiStore** (ui.ts) → organism: AppHeader, AuthModal, FilterDrawer, MiniCart, MobileMenu, ProductCard, QuickViewModal, ToastContainer · sayfa: kategori/[slug], sepet · composable: useToast
 
 ## Composable'lar
 
-- **useAuth** (useAuth.ts) → — henüz kullanılmıyor —
-- **useCart** (useCart.ts) → molecule: CartRow · organism: MiniCart, ProductCard · sayfa: sepet, urun/[id]
+- **useAuth** (useAuth.ts) → organism: LoginForm, RegisterForm, ResetPasswordForm · sayfa: hesap/index
+- **useCart** (useCart.ts) → organism: MiniCart, ProductCard, QuickViewModal · sayfa: sepet, urun/[id]
 - **useDebounce** (useDebounce.ts) → — henüz kullanılmıyor —
-- **useFormValidation** (useFormValidation.ts) → organism: ReviewSection
-- **useProducts** (useProducts.ts) → sayfa: index, kategori/[slug], koleksiyon/[slug]
+- **useFormValidation** (useFormValidation.ts) → organism: AddressForm, LoginForm, RegisterForm, ResetPasswordForm, ReviewSection · sayfa: hesap/index, iletisim
+- **useMyReviews** (useMyReviews.ts) → sayfa: hesap/yorumlar
+- **useProducts** (useProducts.ts) → sayfa: index, kampanya/[slug], kategori/[slug], koleksiyon/[slug]
 - **useReviews** (useReviews.ts) → organism: ReviewSection
-- **useToast** (useToast.ts) → molecule: CartRow · organism: ProductCard, ReviewSection · sayfa: sepet · composable: useCart
+- **useToast** (useToast.ts) → organism: AccountSidebar, AddressForm, LoginForm, ProductCard, RegisterForm, ReviewSection · sayfa: hesap/adresler, hesap/index, iletisim, odeme, sepet · composable: useCart
 
 ## Route middleware
 
-- **auth** → — henüz kullanılmıyor —
-- **cart-not-empty** → — henüz kullanılmıyor —
-- **guest** → — henüz kullanılmıyor —
+- **auth** → sayfa: hesap/adresler, hesap/index, hesap/siparisler/[id], hesap/siparisler/index, hesap/yorumlar, odeme, siparis/[id]
+- **cart-not-empty** → sayfa: odeme
+- **guest** → sayfa: giris, kayit, sifremi-unuttum
 
 ## Layout (template) kullanımı
 
-- **default** → sayfa: index, kategori/[slug], koleksiyon/[slug], sepet, urun/[id]
+- **account** → sayfa: hesap/adresler, hesap/index, hesap/siparisler/[id], hesap/siparisler/index, hesap/yorumlar
+- **auth** → sayfa: giris, kayit, sifremi-unuttum
+- **checkout** → sayfa: odeme
+- **default** → sayfa: arama, favoriler, gizlilik-politikasi, hakkimizda, iade-ve-degisim, iletisim, index, kampanya/[slug], kategori/[slug], koleksiyon/[slug], kullanim-kosullari, magaza, sepet, siparis/[id], sss, urun/[id]
 
 ## Sayfalar ve kullandıkları parçalar
 
-- **index** → bileşenler: ProductCard · store: —
-- **kategori/[slug]** → bileşenler: BaseButton, BaseSkeleton, Breadcrumb, Pagination, SortSelect, FilterSidebar, ProductCard · store: useCatalogStore
+- **arama** → bileşenler: BaseButton, BaseSkeleton, BaseTag, Breadcrumb, Pagination, SearchBar, SortSelect, ProductCard · store: useCatalogStore
+- **favoriler** → bileşenler: BaseButton, BaseSpinner, Breadcrumb, ProductCard · store: useFavoritesStore, useCatalogStore
+- **giris** → bileşenler: LoginForm · store: —
+- **gizlilik-politikasi** → bileşenler: Breadcrumb, InfoBlock · store: —
+- **hakkimizda** → bileşenler: Breadcrumb, InfoBlock · store: —
+- **hesap/adresler** → bileşenler: BaseButton, BaseSpinner, AddressCard, AddressModal · store: useAddressesStore
+- **hesap/index** → bileşenler: BaseButton, BaseInput, FormField · store: —
+- **hesap/siparisler/[id]** → bileşenler: BaseButton, BaseSpinner, Breadcrumb, OrderDetail · store: useOrdersStore
+- **hesap/siparisler/index** → bileşenler: BaseBadge, BaseButton, BasePrice, BaseSpinner · store: useOrdersStore
+- **hesap/yorumlar** → bileşenler: BaseButton, BaseRating, BaseSpinner · store: —
+- **iade-ve-degisim** → bileşenler: Breadcrumb, InfoBlock · store: —
+- **iletisim** → bileşenler: BaseButton, BaseInput, BaseTextarea, Breadcrumb, FormField · store: —
+- **index** → bileşenler: DiscountBadge, CategoryTile, HeroCarousel, ProductCard, TrustBar · store: useCatalogStore
+- **kampanya/[slug]** → bileşenler: BaseButton, BaseSkeleton, DiscountBadge, Breadcrumb, Pagination, SortSelect, ProductCard · store: useCatalogStore
+- **kategori/[slug]** → bileşenler: BaseButton, BaseSkeleton, Breadcrumb, Pagination, SortSelect, FilterDrawer, FilterSidebar, ProductCard · store: useUiStore, useCatalogStore
+- **kayit** → bileşenler: RegisterForm · store: —
 - **koleksiyon/[slug]** → bileşenler: BaseButton, BaseSkeleton, Breadcrumb, Pagination, SortSelect, ProductCard · store: useCatalogStore
-- **sepet** → bileşenler: BaseButton, BaseDivider, BaseSpinner, Breadcrumb, CartItem, CheckoutSummary · store: —
+- **kullanim-kosullari** → bileşenler: Breadcrumb, InfoBlock · store: —
+- **magaza** → bileşenler: BaseSelect, Breadcrumb, FormField · store: —
+- **odeme** → bileşenler: BaseButton, BaseSpinner, AddressCard, OptionCard, StepIndicator, AddressForm, AddressModal, CheckoutSummary · store: useCartStore, useAddressesStore, useOrdersStore
+- **sepet** → bileşenler: BaseButton, BaseCheckbox, BasePrice, BaseSpinner, BaseTextarea, CartRow · store: useAuthStore, useUiStore
+- **sifremi-unuttum** → bileşenler: ResetPasswordForm · store: —
+- **siparis/[id]** → bileşenler: BaseButton, BaseSpinner, OrderDetail · store: useOrdersStore
+- **sss** → bileşenler: AccordionItem, Breadcrumb · store: —
 - **urun/[id]** → bileşenler: BaseBadge, BaseButton, BaseDivider, BaseRating, Breadcrumb, ProductGallery, ProductPrice, QuantitySelector, ProductCard, ReviewSection · store: useCatalogStore, useFavoritesStore
 
 ## Gereksinim kontrolü
 
 | Kalem | Şu an | Asgari | Durum |
 |---|---|---|---|
-| Sayfa | 5 | 15 | eksik (10) |
-| Layout | 1 | 4 | eksik (3) |
-| Atom | 15 | 15 | tamam |
-| Molecule | 14 | 12 | tamam |
-| Organism | 9 | 8 | tamam |
-| Pinia store | 5 | 5 | tamam |
-| Composable | 7 | 6 | tamam |
+| Sayfa | 25 | 15 | tamam |
+| Layout | 4 | 4 | tamam |
+| Atom | 16 | 15 | tamam |
+| Molecule | 18 | 12 | tamam |
+| Organism | 21 | 8 | tamam |
+| Pinia store | 7 | 5 | tamam |
+| Composable | 8 | 6 | tamam |
 | Route middleware | 3 | 3 | tamam |
-| Dinamik/iç içe rota | 3 | 4 | eksik (1) |
+| Dinamik/iç içe rota | 6 | 4 | tamam |
 | Express GET ucu | 13 | 12 | tamam |
-| Firestore koleksiyonu | 4 | 4 | tamam |
-| TypeScript tip/arayüz | 19 | 12 | tamam |
-| Commit | 52 | 50 | tamam |
+| Firestore koleksiyonu | 6 | 4 | tamam |
+| TypeScript tip/arayüz | 30 | 12 | tamam |
+| Commit | 65 | 50 | tamam |
 
-Firestore koleksiyonları: users, carts, favorites, reviews
+Firestore koleksiyonları: addresses, users, carts, favorites, orders, reviews
